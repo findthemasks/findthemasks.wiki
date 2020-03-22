@@ -4,7 +4,7 @@
 
 ### Data-quality procedure
 
-When a new hospital appears in the Form Responses 1 Google Sheet, do the following.
+When a new hospital appears in the "Form Responses 1" Google Sheet, do the following.
 
 * Does it look like a healthcare enterprise? If not, you're done.
 
