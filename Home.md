@@ -14,15 +14,14 @@ When a new hospital appears in the Form Responses 1 Google Sheet, do the followi
 123 Somestreet
 Sometown WA 12345
 
-To do so, I generally Google-search for the existing address snippet, often including part of the hospital's name, to verify that the address makes sense and to pick up the correct city/zip.
+* Google-search for the existing address snippet, often including part of the hospital's name, to verify that the address makes sense and to pick up the correct city/zip.
 
-We then paste the necessary updates into the address field (being certain that the street address is absolutely unchanged). Tip: to line-break within a Google Sheets cell, use Ctrl+Enter.
+* Paste the necessary updates into the address field (being certain that the street address is absolutely unchanged). Tip: to line-break within a Google Sheets cell, use Ctrl+Enter.
 
-Check the remaining text for unmistakable errors, capitalize any necessary capitalization, especially city-name.
+* Check the remaining contributed text for unmistakable errors, capitalize any necessary capitalization, especially city-name.
 
-If everything looks shipshape, hop over to the "moderated" sheet, and add a single "x" in column A. 
+* If everything looks shipshape, hop over to the "moderated" sheet, and add a single "x" in column A. 
 
-To refresh the site's data.json file, load the following URL:
-https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
+* Refresh the site's data.json file, by loading the following URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
 
 data.json is refreshed every 5 minutes, on the :05s. 
