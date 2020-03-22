@@ -1,8 +1,6 @@
+## Data-quality procedure
 
-
-
-
-### Data-quality procedure
+### New Hospitals
 
 When a new hospital appears in the "Form Responses 1" Google Sheet, do the following.
 
@@ -30,6 +28,16 @@ Sometown WA 12345
 
 data.json is refreshed every 5 minutes, on the :05s. 
 
-* Any edits should be done on "Form Responses 1," not on "moderated."
+### Updating Hospitals
 
-* If a hospital has submitted repeat entries, put a comment in the empty column A box to label it as a repeat. This will help other moderators know why it has been un-approved.
+Any edits should be done on "Form Responses 1," not on "moderated."
+
+If a hospital has submitted repeat entries:
+
+* Use the most complete / updated data.
+
+* Remove "x" from Column A for all duplicates; do not delete them.
+
+* Put a comment in the empty column A box to label it as a repeat. This will help other moderators know why it has been un-approved.
+
+* Refresh the site's data.json file for changes to take effect, by loading the following URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
