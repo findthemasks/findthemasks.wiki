@@ -13,6 +13,7 @@ When a new hospital appears in the "Form Responses 1" Google Sheet, do the follo
 "123 Somestreet, Sometown, WA 12345", or just as "123 Somestreet".  We want to reformat it to look like
 
 123 Somestreet
+
 Sometown WA 12345
 
 * Google-search for the existing address snippet, often including part of the hospital's name, to verify that the address makes sense and to pick up the correct city/zip.
