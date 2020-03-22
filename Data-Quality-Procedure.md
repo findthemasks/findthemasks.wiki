@@ -22,6 +22,8 @@ Sometown WA 12345
 
 * Check the remaining contributed text for unmistakable errors, capitalize any necessary capitalization, especially city-name.
 
+* Make sure there are no extra spaces before or after the city name. With our current script, differences in extra spaces around the same city name will cause the script to create a new listing for the same city.
+
 * If everything looks shipshape, hop over to the "moderated" sheet, and add a single "x" in column A. 
 
 * Refresh the site's data.json file, by loading the following URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
