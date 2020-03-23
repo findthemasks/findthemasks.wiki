@@ -22,7 +22,9 @@ Sometown WA 12345
 
 * Check the remaining contributed text for unmistakable errors, capitalize any necessary capitalization, especially city-name.
 
-* Make sure there are no extra spaces before or after the city name. With our current script, differences in extra spaces around the same city name will cause the script to create a new listing for the same city.
+* Make sure there are no extra spaces after the city name. With our current script, differences in extra spaces around the same city name will cause the script to create a new listing for the same city.
+
+* If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href=" > tags. Note that a period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
 
 * If everything looks shipshape, hop over to the "moderated" sheet, and add a single "x" in column A. 
 
