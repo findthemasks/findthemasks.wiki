@@ -6,4 +6,6 @@ Useful documents:
 
 [[Data Quality Procedure]]
 
+[[Geocoding Addresses]]
+
 [[Removing a Hospital]]
