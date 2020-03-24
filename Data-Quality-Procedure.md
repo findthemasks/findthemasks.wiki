@@ -8,9 +8,9 @@ Entries are never deleted, and are referred to by their row numbers. **Never del
 
 ### Detailed data flow: 
 
-1. When the donation form is filled in, the **entered information appears at the bottom of the "Form-Responses 1" sub-Sheet**.
+1. When the donation form is filled in, a **new entry appears at the bottom of the "Form-Responses 1" sub-Sheet**.
 
-2. A **moderator looks at the entry, and makes it "ship-shape'**("standard form" is ambiguous, since we use a Google Form). The address is checked, formatted correctly, any small/unambiguous typos are corrected, capitalization correct.
+2. A **moderator looks at the entry, and makes it "ship-shape'**("standard form" is ambiguous, since we use a Google Form). The address is checked, formatted correctly, any small/unambiguous typos are corrected, capitalization correct. See [[Data Quality Procedure#Entry Formatting|Entry Formatting]] below
 
 3. The entry is **checked for duplication/updates** (presently done largely from memory). If a duplicate is suspected, search the Sheet for a very-unique substring of the hospital name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.
 
