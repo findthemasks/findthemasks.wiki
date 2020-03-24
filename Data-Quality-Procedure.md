@@ -4,7 +4,7 @@
 
 Entries from the Google Form appear in the "Form-Responses 1" sub-sheet, are made compliant with the schema by moderators, checked for data-quality, duplicates are handled. If the entry is ready to go live, an "x" is added to the "approved" column in the "moderated" sub-sheet.  If the entry is not yet ready to go live, or requires extra attention/discussion, a Google Sheets Comment is made on the "approved"-column cell, explaining the issue.
 
-Entries are never deleted, and are referred to by their row numbers.
+Entries are never deleted, and are referred to by their row numbers. **Never delete a row.**
 
 ## More-detailed data flow: 
 
@@ -27,11 +27,7 @@ Entries are never deleted, and are referred to by their row numbers.
 5. When the entry is ready to go, load this URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata . The new entry will go live within 5 minutes.
 
 
-### New Hospitals
-
-When a new hospital appears in the "Form Responses 1" Google Sheet, do the following.
-
-* Does it look like a healthcare enterprise? If not, you're done.
+### Entry Formatting (Ship-Shape)
 
 * The address will probably appear something like: 
 
@@ -52,12 +48,6 @@ Sometown WA 12345
 * Make sure there are no extra spaces after the city name. With our current script, differences in extra spaces around the same city name will cause the script to create a new listing for the same city.
 
 * If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href=" > tags. Note that a period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
-
-* If everything looks shipshape, hop over to the "moderated" sheet, and add a single "x" in column A. 
-
-* Refresh the site's data.json file, by loading the following URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
-
-data.json is refreshed every 5 minutes, on the :05s. 
 
 ### Updating Hospitals
 
