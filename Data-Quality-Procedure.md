@@ -59,6 +59,13 @@ Until we develop more-nuanced guidelines, we must rely on moderators' judgement.
 
 If you have any concern at all, please ask the on the #data Slack channel for extra opinions.
 
+### Coordinating between moderators
+
+1. If another editor has click-focus on a cell, don't edit it unless they have left it untouched for more than 3 minutes.
+
+2. If you are co-editing large blocks of backlog, call out your blocks on the #data Slack.  Saying "I'm entering rows 800-815" will help. No need to call out blocks longer than 15 at a time.
+
+3. If you are co-editing with one other moderator on entries that are streaming in, let one address the backlog from the top, while the other jumps to the most-recent entry and work upward.
 
 
 ### Updating Hospitals
