@@ -85,7 +85,13 @@ Wednesday 3/25 1800-2100:
 
 Wednesday 3/25 2100-0000:
 
+## Useful Links: 
+
 The Sheet: https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/
+
+The magic server-calling URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
+
+Onboarding presentation: https://docs.google.com/presentation/d/1-bGxxrCYb75wtYTwKexqDj-ZGRuGDLK0AJxDvdnARIw/edit#slide=id.g71f8891037_0_25
 
 
  <!-- 
