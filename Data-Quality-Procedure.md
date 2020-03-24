@@ -10,7 +10,7 @@ Entries are never deleted, and are referred to by their row numbers. **Never del
 
 1. When the donation form is filled in, a **new entry appears at the bottom of the "Form-Responses 1" sub-Sheet**.
 
-2. A **moderator looks at the entry, and makes it "ship-shape'**("standard form" is ambiguous, since we use a Google Form). The address is checked, formatted correctly, any small/unambiguous typos are corrected, capitalization correct. See Entry Formatting (having trouble making the hyperlink) below.
+2. A **moderator looks at the entry, and makes it "Publication-Ready"'**. The address is checked, formatted correctly, any small/unambiguous typos are corrected, capitalization correct. See Entry Formatting (having trouble making the hyperlink) below.
 
 3. The entry is **checked for duplication/updates** (presently done largely from memory). If a duplicate is suspected, search the Sheet for a very-unique substring of the hospital name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.
 
@@ -22,12 +22,12 @@ Entries are never deleted, and are referred to by their row numbers. **Never del
 
 * c) It is **not a hospital/recipient**: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-far has been permissive -- if either moderator thinks it is a yes, it is a yes.  Feel free to discuss on the #data Slack. If it is decided not to approve the entry, leave a Google Sheets Comment on the "approved" cell explaining why not/the issue at hand.
 
-* d) It cannot be made "ship-shape", and is still **malformed**. Leave a comment in the "approved" cell quickly explaining the issue, like "Malformed", "cannot resolve address", etc.
+* d) It cannot be made Publication-Ready, and is still **malformed**. Leave a comment in the "approved" cell quickly explaining the issue, like "Malformed", "cannot resolve address", etc.
 
 5. When the entry is ready to go, **load this URL**: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata . The new entry will go live within 5 minutes.
 
 
-### Entry Formatting (Ship-Shape)
+### Entry Formatting (Publication-Ready)
 
 * The address will probably appear something like: 
 
