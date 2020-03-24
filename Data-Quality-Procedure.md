@@ -12,11 +12,11 @@ Entries are never deleted, and are referred to by their row numbers. **Never del
 
 2. A **moderator looks at the entry, and makes it "Publication-Ready"'**. The address is checked, formatted correctly, any small/unambiguous typos are corrected, capitalization correct. See Entry Formatting (having trouble making the hyperlink) below.
 
-3. The entry is **checked for duplication/updates** (presently done largely from memory). If a duplicate is suspected, search the Sheet for a very-unique substring of the hospital name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.
+3. The entry is **checked for duplication/updates** (presently done largely from memory). If a duplicate is suspected, search the Sheet for a very-unique substring of the Recipient name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.
 
 4. **Four possible destinies:**
 
-* a) It is an **entirely new** hospital/recipient, and it is ready to go: Make an "x" in the "approved" column of the "moderated" sub-sheet. The entry is ready to go.
+* a) It is an **entirely new** Recipient, and it is ready to go: Make an "x" in the "approved" column of the "moderated" sub-sheet. The entry is ready to go.
 
 * b) It is a **duplicate/update** of an existing entry: If the entry is a duplicate, assess the new information to see if it is an update or augmentation of the currently-live entry. If the new entry is just better, approve the new one and un-approve the old one, leaving a comment on the old-"approved" cell like "Updated by 607".  If the new entry isn't as good as the old one, mark the new one with a comment in the "approved" cell like "Duplicates 302".
 
@@ -37,7 +37,7 @@ Entries are never deleted, and are referred to by their row numbers. **Never del
 
 Sometown WA 12345
 
-* Google-search for the existing address snippet, often including part of the hospital's name, to verify that the address makes sense and to pick up the correct city/zip.
+* Google-search for the existing address snippet, often including part of the Recipient's name, to verify that the address makes sense and to pick up the correct city/zip.
 
 * Paste the necessary updates into the address field (being certain that the street address is absolutely unchanged). Tip: to line-break within a Google Sheets cell, use Ctrl+Enter.
 
@@ -87,11 +87,11 @@ Wednesday 3/25 2100-0000:
 
 
 
-### Updating Hospitals
+### Updating Recipients
 
 Any edits should be done on "Form Responses 1," not on "moderated."
 
-If a hospital has submitted repeat entries:
+If a Recipient has submitted repeat entries:
 
 * Use the most complete / updated data.
 
