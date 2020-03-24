@@ -24,7 +24,7 @@ Entries are never deleted, and are referred to by their row numbers. **Never del
 
 * d) It cannot be made "ship-shape", and is still **malformed**. Leave a comment in the "approved" cell quickly explaining the issue, like "Malformed", "cannot resolve address", etc.
 
-5. When the entry is ready to go, load this URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata . The new entry will go live within 5 minutes.
+5. When the entry is ready to go, **load this URL**: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata . The new entry will go live within 5 minutes.
 
 
 ### Entry Formatting (Ship-Shape)
