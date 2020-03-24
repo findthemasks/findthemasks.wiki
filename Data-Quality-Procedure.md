@@ -67,6 +67,25 @@ If you have any concern at all, please ask the on the #data Slack channel for ex
 
 3. If you are co-editing with one other moderator on entries that are streaming in, let one address the backlog from the top, while the other jumps to the most-recent entry and work upward.
 
+### Shift Scheduling
+
+Once we are caught up on our backlog, we are interested in having volunteers to update new entries as they come in. Feel free to sign up for 4-hour blocks. The United States still mostly sleeps at night, so it is okay to let the night-time (~midnight-5 am Pacific) go unmoderated for now.
+
+Shifts (all times Pacific), need two at each time:
+
+Wednesday 3/25 0500-0900:
+
+Wednesday 3/25 0900-1200:
+
+Wednesday 3/25 1200-1500:
+
+Wednesday 3/25 1500-1800:
+
+Wednesday 3/25 1800-2100:
+
+Wednesday 3/25 2100-0000:
+
+
 
 ### Updating Hospitals
 
