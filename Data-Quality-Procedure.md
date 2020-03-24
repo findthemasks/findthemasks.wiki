@@ -1,12 +1,12 @@
 ## Data-quality procedure
 
-### Summary of data flow: 
+### Summary: 
 
 Entries from the Google Form appear in the "Form-Responses 1" sub-sheet, are made compliant with the schema by moderators, checked for data-quality, duplicates are handled. If the entry is ready to go live, an "x" is added to the "approved" column in the "moderated" sub-sheet.  If the entry is not yet ready to go live, or requires extra attention/discussion, a Google Sheets Comment is made on the "approved"-column cell, explaining the issue.
 
 Entries are never deleted, and are referred to by their row numbers. **Never delete a row.**
 
-## More-detailed data flow: 
+### Detailed data flow: 
 
 1. When the donation form is filled in, the **entered information appears at the bottom of the "Form-Responses 1" sub-Sheet**.
 
