@@ -49,6 +49,18 @@ Sometown WA 12345
 
 * If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href=" > tags. Note that a period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
 
+### What entities qualify as recipients?
+
+Any moderator will quickly encounter entries where it is unclear whether or not a recipient needs PPE more than an emergency room or ICU. At present, our guidelines are very permissive. They may change as we get guidance from medical professionals. 
+
+Our **no delete** policy means that the status of entries can always be revisited.
+
+Until we develop more-nuanced guidelines, we must rely on moderators' judgement. A useful guideline may be "will this recipient have significant contact with patients?"
+
+If you have any concern at all, please ask the on the #data Slack channel for extra opinions.
+
+
+
 ### Updating Hospitals
 
 Any edits should be done on "Form Responses 1," not on "moderated."
