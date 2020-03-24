@@ -12,9 +12,9 @@ Entries are never deleted, and are referred to by their row numbers.
 
 2. A **moderator looks at the entry, and makes it "ship-shape'**("standard form" is ambiguous, since we use a Google Form). The address is checked, formatted correctly, any small/unambiguous typos are corrected, capitalization correct.
 
-3. The entry is **checked for duplication/updates** (presently done largely from memory) 
+3. The entry is **checked for duplication/updates** (presently done largely from memory). If a duplicate is suspected, search the Sheet for a very-unique substring of the hospital name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.
 
-4. The entry can have **four possible destinies**
+4. **Four possible destinies:**
 
 * a) It is an **entirely new** hospital/recipient, and it is ready to go: Make an "x" in the "approved" column of the "moderated" sub-sheet. The entry is ready to go.
 
