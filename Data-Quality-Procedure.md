@@ -86,7 +86,7 @@ Wednesday 3/25 1800-2100:
 Wednesday 3/25 2100-0000:
 
 
-
+ <!--  -->
 ### Updating Recipients
 
 Any edits should be done on "Form Responses 1," not on "moderated."
@@ -99,4 +99,4 @@ If a Recipient has submitted repeat entries:
 
 * Put a comment in the empty column A box to label it as a repeat. This will help other moderators know why it has been un-approved.
 
-* Refresh the site's data.json file for changes to take effect, by loading the following URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
+* Refresh the site's data.json file for changes to take effect, by loading the following URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata -->
