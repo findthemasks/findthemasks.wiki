@@ -1,5 +1,32 @@
 ## Data-quality procedure
 
+### Summary of data flow: 
+
+Entries from the Google Form appear in the "Form-Responses 1" sub-sheet, are made compliant with the schema by moderators, checked for data-quality, duplicates are handled. If the entry is ready to go live, an "x" is added to the "approved" column in the "moderated" sub-sheet.  If the entry is not yet ready to go live, or requires extra attention/discussion, a Google Sheets Comment is made on the "approved"-column cell, explaining the issue.
+
+Entries are never deleted, and are referred to by their row numbers.
+
+More-detailed data flow: 
+
+1. When the donation form is filled in, the entered information appears at the bottom of the "Form-Responses 1" sub-Sheet.
+
+2. A moderator takes a look at the entry, and is made "ship-shape" (I'd call it "standard form", but that is ambiguous, since we use a Google Form). The address is checked, formatted correctly, any small/unambiguous typos are corrected, capitalization correct.
+
+3. The entry is checked for duplication/updates (presently done largely from memory)
+
+4. The entry can have four possible destinies
+
+* a) It is an entirely new hospital/recipient, and it is ready to go: Make an "x" in the "approved" column of the "moderated" sub-sheet. The entry is ready to go.
+
+* b) It is a duplicate/update of an existing entry: If the entry is a duplicate, assess the new information to see if it is an update or augmentation of the currently-live entry. If the new entry is just better, approve the new one and un-approve the old one, leaving a comment on the old-"approved" cell like "Updated by 607".  If the new entry isn't as good as the old one, mark the new one with a comment in the "approved" cell like "Duplicates 302".
+
+* c) It is not a hospital/recipient: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-far has been permissive -- if either moderator thinks it is a yes, it is a yes.  Feel free to discuss on the #data Slack. If it is decided not to approve the entry, leave a Google Sheets Comment on the "approved" cell explaining why not/the issue at hand.
+
+* d) It cannot be made "ship-shape", and is still malformed. Leave a comment in the "approved" cell quickly explaining the issue, like "Malformed", "cannot resolve address", etc.
+
+5. When the entry is ready to go, load this URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata . The new entry will go live within 5 minutes.
+
+
 ### New Hospitals
 
 When a new hospital appears in the "Form Responses 1" Google Sheet, do the following.
