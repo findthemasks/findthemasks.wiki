@@ -57,7 +57,7 @@ Our **no delete** policy means that the status of entries can always be revisite
 
 Until we develop more-nuanced guidelines, we must rely on moderators' judgement. A useful guideline may be "will this recipient have significant contact with patients?"
 
-If you have any concern at all, please ask the on the #data Slack channel for extra opinions.
+If you're vexed, please ask the on the #data Slack channel for extra opinions.  If everyone is vexed, then the answer is "yes" -- the entry should be included.
 
 ### Coordinating between moderators
 
