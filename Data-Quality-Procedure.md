@@ -21,6 +21,8 @@ When the [Donation Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5
 Each entry (added 3/24 and beyond) will indicate if it's a request to add a new donation site, update an existing donation site, or removing an existing donation site. Sections below outlines procedures for each. 
 
 ## Adding a new donation site
+If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Add a new donation site", then: 
+
 1. **Review data in the entry and make it "Publication-Ready"**, which means it's compliant with the schema format and is high-quality before it is published to the site. See [Entry Formatting section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#entry-formatting-publication-ready) below for details.
 
 2. **Check entry for duplicates.** See [Finding Duplicate Entries section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#finding-duplicate-entries) below for details on how to find duplicates and determine the best way to update, augment or align data. 
@@ -32,10 +34,16 @@ Each entry (added 3/24 and beyond) will indicate if it's a request to add a new 
 4. **Pushing new entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
 ## Updating an existing donation site
-
+If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Edit existing donation site", then 
+1. Follow the procedure outlined in the [Finding Duplicate Entries section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#finding-duplicate-entries). 
 
 ## Removing an existing donation site
-1. If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Remove existing donation site", then find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and remove the "x" from the "Approved" column for that entry. 
+If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Remove existing donation site", then:
+
+1. Find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and remove the "x" from the "Approved" column for that entry. 
+2. **Push updated entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
+
+⚠️ **Never delete an entry! Never delete a row!** They are referred to by their row numbers. ⚠️
 
 # Entry Formatting (Publication-Ready)
 
@@ -44,7 +52,6 @@ Each entry (added 3/24 and beyond) will indicate if it's a request to add a new 
 "123 Somestreet, Sometown, WA 12345", or just as "123 Somestreet".  We want to reformat it to look like
 
 123 Somestreet
-
 Sometown WA 12345
 
 * Google-search for the existing address snippet, often including part of the Recipient's name, to verify that the address makes sense and to pick up the correct city/zip.
@@ -62,16 +69,19 @@ Sometown WA 12345
 * If it is **not a hospital/recipient**: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-far has been permissive -- if either moderator thinks it is a yes, it is a yes.  Feel free to discuss on the #data Slack. If it is decided not to approve the entry, leave a Google Sheets Comment on the "approved" cell explaining why not/the issue at hand.
 
 # Finding Duplicate Entries
-1. Search the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) for a unique substring of the recipient name, address or other unique identifier you see. 
-2. Compare the data on the duplicate entries to determine if you need to augment or update which entry is live.
-* If the new entry's information is better the the previous entry, then 
+ *NOTE: There is currently a new way being developed to ease this process. Once that's finalized, this section will need to be updated.*
+
+1. Search the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) for a unique substring of the recipient name, address or other unique identifier to look for duplicates.
+2. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
+* If the new entry's information is better than the previous entry, then 
    * find the new entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644)
    * add an "x" to the "Approved" column for the new entry
    * remove the "x" from the previous entry
    * leave the following comment on the previous entry's approved cell: "Superseded by [ROW #]" 
-* It is a **duplicate/update** of an existing entry: If the entry is a duplicate, assess the new information to see if it is an update or augmentation of the currently-live entry. If the new entry is just better, approve the new one and un-approve the old one, leaving a comment on the old-"approved" cell like "Updated by 607".  If the new entry isn't as good as the old one, mark the new one with a comment in the "approved" cell like "Duplicates 302".
-
-* If a duplicate is suspected, search the Sheet for a very-unique substring of the Recipient name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.---
+* If the previous entry's information is better than the new entry, then
+   * find the new entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644)
+   * leave the "Approved" column for the new entry blank
+   * leave the following comment on the previous entry's approved cell: "Duplicate of [ROW #]" 
 
 *** 
 
