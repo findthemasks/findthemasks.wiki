@@ -111,12 +111,15 @@ Answer: Leave it empty.
    * find the new entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644)
    * add an "x" to the "Approved" column for the new entry
    * remove the "x" from the previous entry
-   * leave the following comment on the previous entry's approved cell: "Superseded by [ROW #]" <br>
+   * leave the following comment on the previous entry's approved cell: "Superseded by [ROW #]"
+
 * If the previous entry's information is better than the new entry, then
    * find the new entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644)
    * leave the "Approved" column for the new entry blank
    * leave the following comment on the previous entry's approved cell: "Duplicate of [ROW #]" 
 
+### Q: What if the duplicate entries have different drop off addresses? (and neither record seems to have better info than the other)
+Answer: Combine the information and surface both addresses in the entry that's Approved. See Row 1155 for example. 
 
 <br>
 
