@@ -46,30 +46,40 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 ⚠️ **Never delete an entry! Never delete a row!** They are referred to by their row numbers. ⚠️
 
 # Entry Formatting (Publication-Ready)
+This step is important, as it ensures that the data is compliant with the schema format and is high-quality before it is published to the site. For each entry review the following: 
 
-* The address will probably appear something like: 
+## Address
+The "street address for dropoffs" will probably appear something like: "123 Somestreet, Sometown, WA 12345", "123 Somestreet", etc.  
 
-"123 Somestreet, Sometown, WA 12345", or just as "123 Somestreet".  We want to reformat it to look like
+We need to format the address to look like: 
 
 123 Somestreet<br>
 Sometown WA 12345
 
-* Google-search for the existing address snippet, often including part of the Recipient's name, to verify that the address makes sense and to pick up the correct city/zip.
+1. Google-search for the existing address snippet, often including part of the Recipient's name, to verify that the address makes sense and to pick up the correct city/zip.
+2. Paste the necessary updates into the address field (being certain that the street address is absolutely unchanged). Tip: to line-break within a Google Sheets cell, use Ctrl+Enter.
 
-* Paste the necessary updates into the address field (being certain that the street address is absolutely unchanged). Tip: to line-break within a Google Sheets cell, use Ctrl+Enter.
-
-* For New York City locations, specify the borough as well as the city in the "City" field - ie "New York - Bronx" or "New York - Manhattan"
-
-* Check the remaining contributed text for unmistakable errors, capitalize any necessary capitalization, especially city-name.
-
+In the "City" field: 
+* For New York City locations, specify the borough as well as the city - ie "New York - Bronx" or "New York - Manhattan"
 * Make sure there are no extra spaces after the city name. With our current script, differences in extra spaces around the same city name will cause the script to create a new listing for the same city.
+* Check for proper capitalization of the city name.
 
-* If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href=" > tags. Note that a period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
+### Q: What do I do with residential addresses?
+Answer: These often appear to be employees and doctors. We generally leave them in. Add "Residential" to the Drop-off instructions. 
 
+## Hospital/Clinic Name
+* Ensure that the name is the full name for the hospital/clinic. 
 * If it is **not a hospital/recipient**: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-far has been permissive -- if either moderator thinks it is a yes, it is a yes.  Feel free to discuss on the #data Slack. If it is decided not to approve the entry, leave a Google Sheets Comment on the "approved" cell explaining why not/the issue at hand.
 
+## Drop-off Instructions
+* If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href="www.url.com">LINK</a> tags. Tip: A period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
+* Check the contributed text for unmistakable errors, capitalize any necessary capitalization, etc. 
+
+### Q: What do I do when the drop-off instructions field is empty?
+Answer: Leave it empty.
+
 # Finding Duplicate Entries
- *NOTE: There is currently a new way being developed to ease this process. Once that's finalized, this section will need to be updated.*
+*NOTE: There is currently a new way being developed to ease this process. Once that's finalized, this section will need to be updated.*
 
 1. Search the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) for a unique substring of the recipient name, address or other unique identifier to look for duplicates.
 2. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
@@ -95,7 +105,7 @@ Until we develop more-nuanced guidelines, we must rely on moderators' judgement.
 
 If you're vexed, please ask the on the #data Slack channel for extra opinions.  If everyone is vexed, then the answer is "yes" -- the entry should be included.
 
-### Coordinating between moderators
+# Coordinating between moderators
 
 1. If another editor has click-focus on a cell, don't edit it unless they have left it untouched for more than 3 minutes.
 
@@ -103,17 +113,8 @@ If you're vexed, please ask the on the #data Slack channel for extra opinions.  
 
 3. If you are co-editing with one other moderator on entries that are streaming in, let one address the backlog from the top, while the other jumps to the most-recent entry and work upward.
 
-### What do I do with?
 
-#### Residential addresses?
-These often appear to be employees and doctors. We generally leave them in. Add "Residential" to the Drop-off instructions. 
-
-#### The drop-off instructions field is empty.
-
-Leave it empty.
-
-
-### Shift Scheduling
+# Moderator Shift Scheduling
 
 Once we are caught up on our backlog, we are interested in having volunteers to update new entries as they come in. Feel free to sign up for 4-hour blocks. The United States still mostly sleeps at night, so it is okay to let the night-time (~midnight-5 am Pacific) go unmoderated for now.
 
@@ -131,7 +132,7 @@ Wednesday 3/25 1800-2100:
 
 Wednesday 3/25 2100-0000:
 
-## Useful Links: 
+# Useful Links: 
 
 The Sheet: https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/
 
