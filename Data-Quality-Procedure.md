@@ -94,7 +94,7 @@ Answer: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-
 <br>
 
 ## Drop-off Instructions
-* If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href="www.url.com" tags. Tip: A period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
+* If there is a link in the instructions, convert plain text to a clickable link by formatting it using `<a href="www.url.com"` tags. Tip: A period after `</a>` sometimes doesn't play nice with formatting, so put it before `</a>`.
 * Check the contributed text for unmistakable errors, capitalize any necessary capitalization, etc. 
 
 ### Q: What do I do when the drop-off instructions field is empty?
