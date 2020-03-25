@@ -63,6 +63,7 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 This step is important, as it ensures that the data is compliant with the schema format and is high-quality before it is published to the site. For each entry review the following: 
 
 <br>
+
 ## Address
 The "street address for dropoffs" will probably appear something like: "123 Somestreet, Sometown, WA 12345", "123 Somestreet", etc.  
 
