@@ -1,12 +1,14 @@
-# Procedure Summary
-This is a high-level summary of the most common flow, adding a new donation site. If you are new to this process, please read the entire wiki in it's entirety before beginning to moderate data.   
+If you are new to this process, please read the entire wiki in it's entirety before beginning to moderate data. 
 
-1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). New entries could be asking to add a new donation site, updating an existing donation site's info, or remove an existing site. The most common scenario is adding a new donation site. Steps 2-4 below give a summary of this procedure. See the Detailed Data Flow section below for details on updating & removing donation sites.
-2. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
-3. When an entry is ready to go live, add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
-4. If an entry is not ready to go live or requires extra attention/discussion, add a Google Sheets Comment on the associated "Approved" column cell in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), explaining the issue.
+⚠️ **Never delete an entry! Never delete a row!** They are referred to by their row numbers. ⚠️
 
-⚠️ **Never delete an entry!** They are referred to by their row numbers. **Never delete a row.**
+# Data Flow
+1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). This is the sub-sheet that collects all the raw data, and the data moderators edit to make the entries "Publication Ready".
+2. The data from the Form-Responses 1 sub-sheet is used to populate the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), which is used to populate the live website. Only entries that are flagged on this sub-sheet will be added to the site. 
+
+# Data Moderator Role
+1. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
+2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
 
 
 ***
@@ -15,27 +17,26 @@ This is a high-level summary of the most common flow, adding a new donation site
 
 When the [Donation Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) is filled in, a new entry appear at the bottom of the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). 
 
-Each entry (posted 3/24 and beyond) will indicate if it's a request to add a new donation site, update an existing donation site, or removing an existing donation site.
+Each entry (added 3/24 and beyond) will indicate if it's a request to add a new donation site, update an existing donation site, or removing an existing donation site. Sections below outlines procedures for each. 
 
 ## Adding a new donation site
-1. A **moderator looks at the entry, and makes it "Publication-Ready"'**, which means it's compliant with the schema format and is high-quality before it is published to the site. See Entry Formatting below for details.
+1. **Review data in the entry and make it "Publication-Ready"'**, which means it's compliant with the schema format and is high-quality before it is published to the site. See [Entry Formatting section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#entry-formatting-publication-ready) below for details.
 
-3. The entry is **checked for duplication/updates** (presently done largely from memory). If a duplicate is suspected, search the Sheet for a very-unique substring of the Recipient name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.
+2. **Check entry for duplicates.** See[Finding Duplicate Entries section]() below for details on how to find duplicates and determine the best way to update, augment or align data. 
 
-4. **Four possible destinies:**
+3. **Approve entry to go-live.** If no duplicate entry is found & the entry is "Publication-Ready", then find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and add an "x" to the "Approved" column on that sheet.
 
-* a) It is an **entirely new** Recipient, and it is ready to go: Make an "x" in the "approved" column of the "moderated" sub-sheet. The entry is ready to go.
+* If an entry is not ready to go live or requires extra attention/discussion, add a Google Sheets Comment on the associated "Approved" column cell in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), explaining the issue. i.e. "Malformed", "Cannot resolve address" etc. 
 
-* b) It is a **duplicate/update** of an existing entry: If the entry is a duplicate, assess the new information to see if it is an update or augmentation of the currently-live entry. If the new entry is just better, approve the new one and un-approve the old one, leaving a comment on the old-"approved" cell like "Updated by 607".  If the new entry isn't as good as the old one, mark the new one with a comment in the "approved" cell like "Duplicates 302".
+4. **Pushing new entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
-* c) It is **not a hospital/recipient**: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-far has been permissive -- if either moderator thinks it is a yes, it is a yes.  Feel free to discuss on the #data Slack. If it is decided not to approve the entry, leave a Google Sheets Comment on the "approved" cell explaining why not/the issue at hand.
-
-* d) It cannot be made Publication-Ready, and is still **malformed**. Leave a comment in the "approved" cell quickly explaining the issue, like "Malformed", "cannot resolve address", etc.
-
-5. When the entry is ready to go, **load this URL**: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata . The new entry will go live within 5 minutes.
+## Updating an existing donation site
 
 
-### Entry Formatting (Publication-Ready)
+## Removing an existing donation site
+1. Find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and remove the "x" from the "Approved" column for that entry. 
+
+# Entry Formatting (Publication-Ready)
 
 * The address will probably appear something like: 
 
@@ -57,7 +58,23 @@ Sometown WA 12345
 
 * If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href=" > tags. Note that a period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
 
-### What entities qualify as recipients?
+* If it is **not a hospital/recipient**: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-far has been permissive -- if either moderator thinks it is a yes, it is a yes.  Feel free to discuss on the #data Slack. If it is decided not to approve the entry, leave a Google Sheets Comment on the "approved" cell explaining why not/the issue at hand.
+
+# Finding Duplicate Entries
+1. Search the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) for a unique substring of the recipient name, address or other unique identifier you see. 
+2. Compare the data on the duplicate entries to determine if you need to augment or update which entry is live.
+* If the new entry's information is better the the previous entry, then 
+   * find the new entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644)
+   * add an "x" to the "Approved" column for the new entry
+   * remove the "x" from the previous entry
+   * leave the following comment on the previous entry's approved cell: "Superseded by [ROW #]" 
+* It is a **duplicate/update** of an existing entry: If the entry is a duplicate, assess the new information to see if it is an update or augmentation of the currently-live entry. If the new entry is just better, approve the new one and un-approve the old one, leaving a comment on the old-"approved" cell like "Updated by 607".  If the new entry isn't as good as the old one, mark the new one with a comment in the "approved" cell like "Duplicates 302".
+
+* If a duplicate is suspected, search the Sheet for a very-unique substring of the Recipient name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.---
+
+*** 
+
+# What entities qualify as recipients?
 
 Any moderator will quickly encounter entries where it is unclear whether or not a recipient needs PPE more than an emergency room or ICU. At present, our guidelines are very permissive. They may change as we get guidance from medical professionals. 
 
