@@ -2,10 +2,12 @@ If you are new to this process, please read the entire wiki in it's entirety bef
 
 ⚠️ **Never delete an entry! Never delete a row!** They are referred to by their row numbers. ⚠️
 
+<br>
 # Data Flow
 1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). This is the sub-sheet that collects all the raw data, and the data moderators edit to make the entries "Publication Ready".
 2. The data from the Form-Responses 1 sub-sheet is used to populate the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), which is used to populate the live website. Only entries that are flagged on this sub-sheet will be added to the site. 
 
+<br>
 # Data Moderator Role
 1. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
@@ -14,12 +16,14 @@ Have questions as a moderator? Ask them in the Slack #data channel.
 
 ***
 
+<br>
 # Detailed Data Procedure
 
 When the [Donation Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) is filled in, a new entry appear at the bottom of the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). 
 
 Each entry (added 3/24 and beyond) will indicate if it's a request to add a new donation site, update an existing donation site, or removing an existing donation site. Sections below outlines procedures for each. 
 
+<br>
 ## Adding a new donation site
 If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Add a new donation site", then: 
 
@@ -33,10 +37,12 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 4. **Pushing new entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
+<br>
 ## Updating an existing donation site
 If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Edit existing donation site", then 
 1. Follow the procedure outlined in the [Finding Duplicate Entries section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#finding-duplicate-entries). 
 
+<br>
 ## Removing an existing donation site
 If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Remove existing donation site", then:
 
@@ -45,9 +51,11 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 ⚠️ **Never delete an entry! Never delete a row!** They are referred to by their row numbers. ⚠️
 
+<br>
 # Entry Formatting (Publication-Ready)
 This step is important, as it ensures that the data is compliant with the schema format and is high-quality before it is published to the site. For each entry review the following: 
 
+<br>
 ## Address
 The "street address for dropoffs" will probably appear something like: "123 Somestreet, Sometown, WA 12345", "123 Somestreet", etc.  
 
@@ -67,12 +75,14 @@ In the "City" field:
 ### Q: What do I do with residential addresses?
 Answer: These often appear to be employees and doctors. We generally leave them in. Add "Residential" to the Drop-off instructions. 
 
+<br>
 ## Hospital/Clinic Name
 * Ensure that the name is the full name for the hospital/clinic. 
 
 ### Q: What if it is **not a hospital/recipient**? 
 Answer: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-far has been permissive -- if either moderator thinks it is a yes, it is a yes.  Feel free to discuss on the #data Slack. If it is decided not to approve the entry, leave a Google Sheets Comment on the "approved" cell explaining why not/the issue at hand. See more details in the [What entities qualify as recipients? section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#what-entities-qualify-as-recipients). 
 
+<br>
 ## Drop-off Instructions
 * If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href="www.url.com" tags. Tip: A period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
 * Check the contributed text for unmistakable errors, capitalize any necessary capitalization, etc. 
@@ -80,6 +90,7 @@ Answer: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-
 ### Q: What do I do when the drop-off instructions field is empty?
 Answer: Leave it empty.
 
+<br>
 # Finding Duplicate Entries
 *NOTE: There is currently a new way being developed to ease this process. Once that's finalized, this section will need to be updated.*
 
@@ -95,8 +106,8 @@ Answer: Leave it empty.
    * leave the "Approved" column for the new entry blank
    * leave the following comment on the previous entry's approved cell: "Duplicate of [ROW #]" 
 
-*** 
 
+<br>
 # What entities qualify as recipients?
 
 Any moderator will quickly encounter entries where it is unclear whether or not a recipient needs PPE more than an emergency room or ICU. At present, our guidelines are very permissive. They may change as we get guidance from medical professionals. 
@@ -107,6 +118,7 @@ Until we develop more-nuanced guidelines, we must rely on moderators' judgement.
 
 If you're vexed, please ask the on the #data Slack channel for extra opinions.  If everyone is vexed, then the answer is "yes" -- the entry should be included.
 
+<br>
 # Coordinating between moderators
 
 1. If another editor has click-focus on a cell, don't edit it unless they have left it untouched for more than 3 minutes.
@@ -115,7 +127,7 @@ If you're vexed, please ask the on the #data Slack channel for extra opinions.  
 
 3. If you are co-editing with one other moderator on entries that are streaming in, let one address the backlog from the top, while the other jumps to the most-recent entry and work upward.
 
-
+<br>
 # Moderator Shift Scheduling
 
 Once we are caught up on our backlog, we are interested in having volunteers to update new entries as they come in. Feel free to sign up for 4-hour blocks. The United States still mostly sleeps at night, so it is okay to let the night-time (~midnight-5 am Pacific) go unmoderated for now.
@@ -134,6 +146,7 @@ Wednesday 3/25 1800-2100:
 
 Wednesday 3/25 2100-0000:
 
+<br>
 # Useful Links: 
 
 The Sheet: https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/
