@@ -72,6 +72,10 @@ If you're vexed, please ask the on the #data Slack channel for extra opinions.  
 #### Residential addresses?
 These often appear to be employees and doctors. We generally leave them in. Add "Residential" to the Drop-off instructions. 
 
+#### The drop-off instructions field is empty.
+
+Leave it empty.
+
 
 ### Shift Scheduling
 
