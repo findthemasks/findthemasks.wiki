@@ -1,7 +1,8 @@
-# Procedure Summary: 
+# Procedure Summary
+This is a high-level summary of the most common flow, adding a new donation site. If you are new to this process, please read the entire wiki in it's entirety before beginning to moderate data.   
 
 1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). New entries could be asking to add a new donation site, updating an existing donation site's info, or remove an existing site. The most common scenario is adding a new donation site. Steps 2-4 below give a summary of this procedure. See the Detailed Data Flow section below for details on updating & removing donation sites.
-2. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema and is high-quality before it is published to the site. This involves cleaning up and verifying addresses of donation sites, deduplicating entries, etc.
+2. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 3. When an entry is ready to go live, add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
 4. If an entry is not ready to go live or requires extra attention/discussion, add a Google Sheets Comment on the associated "Approved" column cell in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), explaining the issue.
 
@@ -10,12 +11,14 @@
 
 ***
 
+# Detailed Data Procedure
 
-### Detailed data flow: 
+When the [Donation Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) is filled in, a new entry appear at the bottom of the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). 
 
-1. When the donation form is filled in, a **new entry appears at the bottom of the "Form-Responses 1" sub-Sheet**.
+Each entry (posted 3/24 and beyond) will indicate if it's a request to add a new donation site, update an existing donation site, or removing an existing donation site.
 
-2. A **moderator looks at the entry, and makes it "Publication-Ready"'**. The address is checked, formatted correctly, any small/unambiguous typos are corrected, capitalization correct. See Entry Formatting (having trouble making the hyperlink) below.
+## Adding a new donation site
+1. A **moderator looks at the entry, and makes it "Publication-Ready"'**, which means it's compliant with the schema format and is high-quality before it is published to the site. See Entry Formatting below for details.
 
 3. The entry is **checked for duplication/updates** (presently done largely from memory). If a duplicate is suspected, search the Sheet for a very-unique substring of the Recipient name, or for a unique substring of the entry's address. If the entry is a duplicate/update, see the duplicate-destiny below.
 
