@@ -180,6 +180,31 @@ Address the dupe as usual. Remove the "approved" "x" as the final step, so that 
 
 <br>
 
+# "Quick And Dirty" Moderator Role
+
+This is a fun one, and the role in which we start our new moderators. You get to help hospitals and other recipients get listed for donations immediately. The goal is to get most entries up quickly.
+
+New recipients will appear at the bottom of the Form Responses Google Sheet-tab.
+
+Look at their address (Column C, as of 1322, 3/25) and the auto-generated address (Column N, as of 1322 3/25). If the auto-generated address looks correct/plausible, copy the auto-generated address and paste it into the "drop-off address" column (Column C, as of 1322 3/25). Be **certain** that you are copying/pasting the right one! If the original address-information is lost here, we will lose that information forever (we're working on a fix to make that safer). 
+
+Switch to the "moderated" Google-Sheet tab. 
+
+Write/paste "Q&D Only" into the "residence" column (Column C, as of 1335 3/25 - we'll change the name/guidance soon). 
+
+Now, we'll need your judgement. If the recipient looks like a clear candidate for PPE (Hospitals, medical centers, EMS, doctor's office, etc.), place an "x" in the "Approved" column (Column A). Other moderators will handle the subtle cases.  If you're not sure, don't approve them. We want to get the bulk of them up fast.
+
+Publish the entry by loading the magic URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
+
+You're done. The site will go live at findthemasks.com within 5 minutes, and donors can get PPE to the recipients.
+
+_If you have extra time_, feel free to work upward from the bottom and correct simple capitalization/spelling errors in entries, especially in the name of the institution.  Don't worry about duplicate entries -- handle them as usual. De-duplicating moderators will handle them, too.
+
+Please **do** keep an eye on #data Slack, to see if we need to stop publishing (sometimes the devs ask us to stop) and to watch/learn-from the more-experienced moderators -- that'll be you, soon.
+
+
+
+
 # Useful Links: 
 
 The Sheet: https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/
