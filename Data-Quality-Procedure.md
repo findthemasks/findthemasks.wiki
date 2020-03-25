@@ -74,7 +74,7 @@ Answer: These often appear to be employees and doctors. We generally leave them 
 Answer: Discussions are ongoing regarding ethics/directing PPE. Our policy thus-far has been permissive -- if either moderator thinks it is a yes, it is a yes.  Feel free to discuss on the #data Slack. If it is decided not to approve the entry, leave a Google Sheets Comment on the "approved" cell explaining why not/the issue at hand. See more details in the [What entities qualify as recipients? section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#what-entities-qualify-as-recipients). 
 
 ## Drop-off Instructions
-* If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href="www.url.com"> LINK /a> tags. Tip: A period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
+* If there is a link in the instructions, convert plain text to a clickable link by formatting it using <a href="www.url.com" tags. Tip: A period after </a> sometimes doesn't play nice with formatting, so put it before </a>.
 * Check the contributed text for unmistakable errors, capitalize any necessary capitalization, etc. 
 
 ### Q: What do I do when the drop-off instructions field is empty?
