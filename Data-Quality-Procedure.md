@@ -168,6 +168,18 @@ Wednesday 3/25 2100-0000:
 
 <br>
 
+# Using the Dupe Addresses and Dupe Names Sheet-tab tools
+
+Removing duplicates and updating entries is time-consuming work -- our amazing devs worked up a SQL query that detects a lot of them for us. They work as follows:
+
+IF 2+ entries have an exact-address (or name) match AND they are approved, then they will appear at the top of the Dupe Addresses (Names) Google Sheet tabs.
+
+When a dupe is identified, Ctrl+F search for the address within the "moderated" tab to learn about the duplicated entries. Searching for the street-address alone can sometimes turn up more dupes. 
+
+Address the dupe as usual. Remove the "approved" "x" as the final step, so that the dupe-detector can help moderators come back if the dupe isn't fully addressed.
+
+<br>
+
 # Useful Links: 
 
 The Sheet: https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/
