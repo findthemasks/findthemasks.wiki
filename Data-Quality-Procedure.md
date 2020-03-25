@@ -10,6 +10,7 @@ If you are new to this process, please read the entire wiki in it's entirety bef
 1. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
 
+Have questions as a moderator? Ask them in the Slack #data channel. 
 
 ***
 
@@ -20,9 +21,9 @@ When the [Donation Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5
 Each entry (added 3/24 and beyond) will indicate if it's a request to add a new donation site, update an existing donation site, or removing an existing donation site. Sections below outlines procedures for each. 
 
 ## Adding a new donation site
-1. **Review data in the entry and make it "Publication-Ready"'**, which means it's compliant with the schema format and is high-quality before it is published to the site. See [Entry Formatting section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#entry-formatting-publication-ready) below for details.
+1. **Review data in the entry and make it "Publication-Ready"**, which means it's compliant with the schema format and is high-quality before it is published to the site. See [Entry Formatting section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#entry-formatting-publication-ready) below for details.
 
-2. **Check entry for duplicates.** See[Finding Duplicate Entries section]() below for details on how to find duplicates and determine the best way to update, augment or align data. 
+2. **Check entry for duplicates.** See [Finding Duplicate Entries section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#finding-duplicate-entries) below for details on how to find duplicates and determine the best way to update, augment or align data. 
 
 3. **Approve entry to go-live.** If no duplicate entry is found & the entry is "Publication-Ready", then find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and add an "x" to the "Approved" column on that sheet.
 
@@ -34,7 +35,7 @@ Each entry (added 3/24 and beyond) will indicate if it's a request to add a new 
 
 
 ## Removing an existing donation site
-1. Find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and remove the "x" from the "Approved" column for that entry. 
+1. If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Remove existing donation site", then find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and remove the "x" from the "Approved" column for that entry. 
 
 # Entry Formatting (Publication-Ready)
 
