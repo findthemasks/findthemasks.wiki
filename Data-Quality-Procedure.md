@@ -184,21 +184,21 @@ Address the dupe as usual. Remove the "approved" "x" as the final step, so that 
 
 This is a fun one, and the role in which we start our new moderators. You get to help hospitals and other recipients get listed for donations immediately. The goal is to get most entries up quickly.
 
-New recipients will appear at the bottom of the Form Responses Google Sheet-tab.
+1. New recipients will appear at the bottom of the Form Responses Google Sheet-tab.
 
-Look at their address (Column C, as of 1322, 3/25) and the auto-generated address (Column N, as of 1322 3/25). If there is no auto-generated address, wait for one to appear. A script will do it for you.
+2. Look at their address (Column C, as of 1322, 3/25) and the auto-generated address (Column N, as of 1322 3/25). If there is no auto-generated address, wait for one to appear. A script will do it for you.
 
-If the auto-generated address looks correct/plausible, copy the auto-generated address and paste it into the "drop-off address" column (Column C, as of 1322 3/25). Be **certain** that you are copying/pasting the right one! If the original address-information is lost here, we will lose that information forever (we're working on a fix to make that safer). 
+3. If the auto-generated address looks correct/plausible, copy the auto-generated address and paste it into the "drop-off address" column (Column C, as of 1322 3/25). Be **certain** that you are copying/pasting the right one! If the original address-information is lost here, we will lose that information forever (we're working on a fix to make that safer). If important information is going to be lost ("Service Center", "At curb", etc.), add that information to the "Drop-off description" before pasting in the auto-generated address.
 
-Switch to the "moderated" Google-Sheet tab. 
+4. Switch to the "moderated" Google-Sheet tab. 
 
-Write/paste "Q&D Only" into the "residence" column (Column C, as of 1335 3/25 - we'll change the name/guidance soon). 
+5. Write/paste "Q&D Only" into the "residence" column (Column C, as of 1335 3/25 - we'll change the name/guidance soon). 
 
-Now, we'll need your judgement. If the recipient looks like a clear candidate for PPE (Hospitals, medical centers, EMS, doctor's office, etc.), place an "x" in the "Approved" column (Column A). Other moderators will handle the subtle cases.  If you're not sure, don't approve them. We want to get the bulk of them up fast.
+6. Now, we'll need your judgement. If the recipient looks like a clear candidate for PPE (Hospitals, medical centers, EMS, doctor's office, etc.), place an "x" in the "Approved" column (Column A). Other moderators will handle the subtle cases.  If you're not sure, don't approve them. We want to get the bulk of them up fast.
 
-Publish the entry by loading the magic URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
+7. Publish the entry by loading the magic URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
 
-You're done. The site will go live at findthemasks.com within 5 minutes, and donors can get PPE to the recipients.
+8. You're done. The site will go live at findthemasks.com within 5 minutes, and donors can get PPE to the recipients.
 
 _If you have extra time_, feel free to work upward from the bottom and correct simple capitalization/spelling errors in entries, especially in the name of the institution.  Don't worry about duplicate entries -- handle them as usual. De-duplicating moderators will handle them, too.
 
