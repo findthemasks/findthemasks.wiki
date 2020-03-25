@@ -213,6 +213,8 @@ The magic server-calling URL: https://us-central1-findthemasks.cloudfunctions.ne
 
 Onboarding presentation: https://docs.google.com/presentation/d/1-bGxxrCYb75wtYTwKexqDj-ZGRuGDLK0AJxDvdnARIw/edit#slide=id.g71f8891037_0_25
 
+The data mod slack: https://join.slack.com/t/findthemasks/shared_invite/zt-czdjjznp-p8~9oKuXtV_gn7wEBZGGoA
+
 
  <!-- 
 ### Updating Recipients
