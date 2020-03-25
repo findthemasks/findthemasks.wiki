@@ -1,6 +1,4 @@
-## Data-quality procedure
-
-### Procedure Summary: 
+# Procedure Summary: 
 
 1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507).
 2. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema and is high-quality before it is published to the site. This involves cleaning up and verifying addresses of donation sites, deduplicating entries, etc.
