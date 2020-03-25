@@ -186,7 +186,9 @@ This is a fun one, and the role in which we start our new moderators. You get to
 
 New recipients will appear at the bottom of the Form Responses Google Sheet-tab.
 
-Look at their address (Column C, as of 1322, 3/25) and the auto-generated address (Column N, as of 1322 3/25). If the auto-generated address looks correct/plausible, copy the auto-generated address and paste it into the "drop-off address" column (Column C, as of 1322 3/25). Be **certain** that you are copying/pasting the right one! If the original address-information is lost here, we will lose that information forever (we're working on a fix to make that safer). 
+Look at their address (Column C, as of 1322, 3/25) and the auto-generated address (Column N, as of 1322 3/25). If there is no auto-generated address, wait for one to appear. A script will do it for you.
+
+If the auto-generated address looks correct/plausible, copy the auto-generated address and paste it into the "drop-off address" column (Column C, as of 1322 3/25). Be **certain** that you are copying/pasting the right one! If the original address-information is lost here, we will lose that information forever (we're working on a fix to make that safer). 
 
 Switch to the "moderated" Google-Sheet tab. 
 
