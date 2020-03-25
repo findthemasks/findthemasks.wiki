@@ -130,6 +130,9 @@ Until we develop more-nuanced guidelines, we must rely on moderators' judgement.
 
 If you're vexed, please ask the on the #data Slack channel for extra opinions.  If everyone is vexed, then the answer is "yes" -- the entry should be included.
 
+* **Dentists:** If the clinic is continuing emergency procedures, then approve. Check their website for info, or call the clinic to verify. 
+
+
 <br>
 
 # Coordinating between moderators
