@@ -6,7 +6,7 @@ If you are new to this process, please read the entire wiki in it's entirety bef
 
 # Data Flow
 1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). This is the sub-sheet that collects all the raw data, and the data moderators edit to make the entries "Publication Ready".
-2. The data from the Form-Responses 1 sub-sheet is used to populate the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), which is used to populate the live website. Only entries that are flagged on this sub-sheet will be added to the site. 
+2. The data from the Form-Responses 1 sub-sheet is used to populate the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), which is used to populate the live website. Only entries with an "x" placed in the "Approved" cell will be added to the site. 
 
 <br> 
 
