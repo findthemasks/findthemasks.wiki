@@ -205,6 +205,21 @@ _If you have extra time_, feel free to work upward from the bottom and correct s
 Please **do** keep an eye on #data Slack, to see if we need to stop publishing (sometimes the devs ask us to stop) and to watch/learn-from the more-experienced moderators -- that'll be you, soon.
 
 
+# Remove/Update Moderator Role
+
+In this role, you'll be trying to keep our listings up to date. On ~3/24, we added a new question for our recipients, asking whether they were requesting a new listing, an updated listing, or that existing listings be removed.
+
+Scan the relevant Column in Form Responses 1 (Column I, at 2:10pm, 3/25) for "Edit an existing site" or "Remove an existing site". When you find a row with one of them, do the following:
+
+**Remove an existing site**: Search the "moderated" sheet for all entries above the "remove" entry. If any have an "x" in the "approve" column (A), remove the "x", and leave a comment referencing the removal entry. "Removed by request 1155".  If the removal request has been approved with an "x", remove the "x" and leave the comment "removal request".
+
+
+
+
+
+
+
+
 
 
 # Useful Links: 
