@@ -67,6 +67,12 @@ If you're vexed, please ask the on the #data Slack channel for extra opinions.  
 
 3. If you are co-editing with one other moderator on entries that are streaming in, let one address the backlog from the top, while the other jumps to the most-recent entry and work upward.
 
+### What do I do with?
+
+#### Residential addresses?
+These often appear to be employees and doctors. We generally leave them in. Add "Residential" to the Drop-off instructions. 
+
+
 ### Shift Scheduling
 
 Once we are caught up on our backlog, we are interested in having volunteers to update new entries as they come in. Feel free to sign up for 4-hour blocks. The United States still mostly sleeps at night, so it is okay to let the night-time (~midnight-5 am Pacific) go unmoderated for now.
