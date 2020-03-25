@@ -211,7 +211,11 @@ In this role, you'll be trying to keep our listings up to date. On ~3/24, we add
 
 Scan the relevant Column in Form Responses 1 (Column I, at 2:10pm, 3/25) for "Edit an existing site" or "Remove an existing site". When you find a row with one of them, do the following:
 
-**Remove an existing site**: Search the "moderated" sheet for all entries above the "remove" entry. If any have an "x" in the "approve" column (A), remove the "x", and leave a comment referencing the removal entry. "Removed by request 1155".  If the removal request has been approved with an "x", remove the "x" and leave the comment "removal request".
+**Remove an existing site**: Search the "moderated" sheet for all entries above the "remove" entry. If any have an "x" in the "approve" column (A), remove the "x", and leave a Google Sheet comment referencing the removal entry. "Removed by request 1155".  If the removal request has been approved with an "x", remove the "x" and leave the comment "removal request".
+
+** Edit an existing site **: Search the "moderated" sheet for the relevant institution in entries above the "update" entry. Remove the approval "x" for any older entries, and leave a Google Sheet comment referencing the new entry, i.e.  "Updated by request 1155".  If it seems prudent to include information in older entries in the new, updated entry, add that information to the entry on the Form Responses sheet. 
+
+If you have questions, ask on #data Slack. We are there for you.  First, do no harm, here. 
 
 
 
