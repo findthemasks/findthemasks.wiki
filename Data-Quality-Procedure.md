@@ -1,4 +1,4 @@
-If you are new to this process, please read the entire wiki in it's entirety before beginning to moderate data. 
+If you are new to this process, please read the entire wiki before beginning to moderate data. 
 
 ⚠️ **Never delete an entry! Never delete a row!** They are referred to by their row numbers. ⚠️
 
@@ -6,7 +6,7 @@ If you are new to this process, please read the entire wiki in it's entirety bef
 
 # Data Flow
 1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). This is the sub-sheet that collects all the raw data, and the data moderators edit to make the entries "Publication Ready".
-2. The data from the Form-Responses 1 sub-sheet is used to populate the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), which is used to populate the live website. Only entries with an "x" placed in the "Approved" cell will be added to the site. Moderators only edit the "Approved" cells on this sheet. Do not edit any other column. 
+2. Only entries with an "x" placed in the "Approved" cell will be added to the live website.
 
 <br> 
 
@@ -22,9 +22,9 @@ Have questions as a moderator? Ask them in the Slack #data channel.
 
 # Detailed Data Procedure
 
-When the [Donation Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) is filled in, a new entry appear at the bottom of the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). 
+When the [Donation Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) is filled in, a new entry appears at the bottom of the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). 
 
-Each entry (added 3/24 and beyond) will indicate if it's a request to add a new donation site, update an existing donation site, or removing an existing donation site. Sections below outlines procedures for each. 
+Each entry (added 3/24 and beyond) will indicate if it is a request to add a new donation site, update an existing donation site, or remove an existing donation site. Sections below outline procedures for each. 
 
 <br>
 
@@ -35,9 +35,9 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 2. **Check entry for duplicates.** See [Finding Duplicate Entries section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#finding-duplicate-entries) below for details on how to find duplicates and determine the best way to update, augment or align data. 
 
-3. **Approve entry to go-live.** If no duplicate entry is found & the entry is "Publication-Ready", then find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and add an "x" to the "Approved" column on that sheet.
+3. **Approve entry to go-live.** If no duplicate entry is found & the entry is "Publication-Ready", then add an "x" to the "Approved" column on that sheet.
 
-* If an entry is not ready to go live or requires extra attention/discussion, add a Google Sheets Comment on the associated "Approved" column cell in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644), explaining the issue. i.e. "Malformed", "Cannot resolve address" etc. 
+* If an entry is not ready to go live or requires extra attention/discussion, add a Google Sheets Comment on the associated "Approved" column cell explaining the issue. i.e. "Malformed", "Cannot resolve address" etc. 
 
 4. **Pushing new entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
@@ -55,12 +55,12 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 1. Find the exact entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644) and remove the "x" from the "Approved" column for that entry. 
 2. **Push updated entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
-⚠️ **Never delete an entry! Never delete a row!** They are referred to by their row numbers. ⚠️
+⚠️ **Never delete an entry! Never delete a row!** Entries are referred to by their row numbers. ⚠️
 
 <br>
 
 # Entry Formatting (Publication-Ready)
-This step is important, as it ensures that the data is compliant with the schema format and is high-quality before it is published to the site. For each entry review the following: 
+This step is important, as it ensures that the data are compliant with the schema format and are high-quality before being published to the site. For each entry review the following: 
 
 <br>
 
