@@ -151,7 +151,7 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 ⚠️ **Never delete an entry! Never delete a row!** Entries are referred to by their row numbers. ⚠️
 
 
-#De-Duplicator Moderator role
+# De-Duplicator Moderator role
 
 As of 3/26, these instructions are partially-obsolete. We will update them on 3/26.
 
