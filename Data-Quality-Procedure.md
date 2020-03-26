@@ -54,7 +54,7 @@ Please **do** keep an eye on #data Slack, to see if we need to stop publishing (
 
 # Data Moderator Role
 
-<-- 1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is of high-quality. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
+<!-- 1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is of high-quality. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
 
 Have questions as a moderator? Ask them in the Slack #data channel. 
@@ -90,7 +90,7 @@ If the Recipient qualifies, which will be the vast majority of Recipients, place
 
 8. You're **done** with the entry! Thank you! Probabilistic-PPE is on its way to the recipient. Reload the Publish URL (see bottom of this Wiki) to publish it immediately if you wish.
 
-
+<!--
 <br>
 
 # Detailed Data Procedure
@@ -114,7 +114,7 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 4. **Pushing new entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
-<br>
+<br>-->
 
 ## Updating an existing donation site
 If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Edit existing donation site", then 
