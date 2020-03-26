@@ -5,14 +5,14 @@ If you are new to this process, please read the entire wiki before beginning to 
 <br>
 
 # Data Flow
-1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). This is the sub-sheet that collects all the raw data, and the data moderators edit to make the entries "Publication Ready".
+1. Entries from the [Donation Site Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfgCpK5coPVFC6rJrE7ZhimiZuDoEaL6fo6gYqxsN_FIpJZhg/viewform) appear in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507). This sub-sheet collects all the raw data. Data moderators edit the sheet to make the entries "Publication Ready".
 2. Only entries with an "x" placed in the "Approved" cell will be added to the live website.
 
 <br> 
 
 # Quick-Moderator Role
 
-This is a fun one -- the role in which we start new moderators. You get to help hospitals and other recipients get listed for donations immediately. The goal is to get most entries up quickly.
+This is a fun and easy role in which we start new moderators. You help hospitals and other recipients get listed for donations immediately. The goal is to get most entries up quickly.
 
 1. New Recipients appear at the bottom of the Form Responses Google Sheet-tab.
 
@@ -22,7 +22,7 @@ This is a fun one -- the role in which we start new moderators. You get to help 
 
 If the Final Address is inconsistent with the "street address for drop-offs", City, and State, adjust the Final Address to make it consistent. (Unlike past procedures, there is no longer any need to alter the original information.)
 
-4. Write/paste "Q" into the "Mod Status" column (Column C)
+4. Put a Q (for "Quick") into the "Mod Status" column (Column C)
 
 5. If the recipient looks like a clear candidate for PPE (Hospitals, medical centers, EMS, doctor's office, etc.), place an "x" in the "Approved" column (Column A). Other moderators will handle the subtle cases.  If you're not sure, don't approve them. We want to get obvious recipients up fast.
 
@@ -30,7 +30,7 @@ If the Final Address is inconsistent with the "street address for drop-offs", Ci
 
 7. You're done. The site will go live at findthemasks.com within 5 minutes, and donors can get PPE to the recipients.
 
-Thanks to increasing automation, this role should feel really easy much of the time. It is mostly typing "Q" and "x".  
+Thanks to increasing automation, this role should feel really easy much of the time. It is mostly typing "Q" and "x".
 
 _If you have extra time_, feel free to work upward from the bottom and correct simple capitalization/spelling errors in entries, in the Name, City, and Drop-off instructions. Don't worry about duplicate entries -- handle them as usual. De-duplicating moderators will handle them.
 
@@ -39,7 +39,8 @@ Please **do** keep an eye on #data Slack, to see if we need to stop publishing (
 <br>
 
 # Data Moderator Role
-1. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
+
+1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
 
 Have questions as a moderator? Ask them in the Slack #data channel. 
