@@ -52,9 +52,9 @@ Please **do** keep an eye on #data Slack, to see if we need to stop publishing (
 
 <br>
 
-# Data Moderator Role
+<!--  # Data Moderator Role
 
-<!-- 1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is of high-quality. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
+1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is of high-quality. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
 
 Have questions as a moderator? Ask them in the Slack #data channel. 
@@ -70,25 +70,25 @@ If you have questions at any time, ask in the #data Slack channel, and other mod
 
 1. **Google?** If you're not sure about the entry, Google the name and address to try to understand a little bit about the Recipient. Does it look legit? Is the address correct?
 
-2. **Address** revisit the Final Address field. Does the formatting look correct? Does it point to the right place? Be skeptical. Adjust it if it needs adjusting.
+2. **Address** revisit the Final Address field. Does the formatting look correct? Does it point to the right place? Be skeptical. Adjust it if it needs adjusting. If the address looks like a residence, see the 'Categorize' step below.
 
-2. **Clean** Clean up the formatting of the listing. Capitalization, punctuation. Feel free to add structure and line-breaks (Ctrl+Enter) to the Drop-off instructions. If instructions are vague, make them clear to the extent that you can. If you are unsure, don't make a change to an instruction.
+3. **Clean** Clean up the formatting of the listing. Capitalization, punctuation. Feel free to add structure and line-breaks (Ctrl+Enter) to the Drop-off instructions. If instructions are vague, make them clear to the extent that you can. If you are unsure, don't make a change to an instruction.
 
-3. **Link**: If the entry includes a URL, format it nicely with <a href=URLGoesHere>Descriptive Text</a> 
+4. **Link**: If the entry includes a URL, format it nicely with <a href=URLGoesHere>Descriptive Text</a> 
 
-4. **Needs**: Have a look at their PPE needs. Clean up capitalization, punctuation. Add clarity where you can, but only if you are sure.
+5. **Needs**: Have a look at their PPE needs. Clean up capitalization, punctuation. Add clarity where you can, but only if you are sure.
 
-5. **Categorize**: We have just added a new field (Column O as of 3 am 3/26) to help us categorize Recipients. As of 3 am on 3/26, the options are Hospital, Outpatient Clinic, Skilled Nursing Facility, Ambulatory Surgical Center, Doctor's Office, Rehab Facility, Mental Health, Addiction Facility, Pharmacy, Dentist, Emergency Medical Services, and Public Health Facility.  If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
+6. **Categorize**: We have just added a new field (Column O as of 3 am 3/26) to help us categorize Recipients. As of 3 am on 3/26, the options are Hospital, Outpatient Clinic, Skilled Nursing Facility, Ambulatory Surgical Center, Doctor's Office, Rehab Facility, Mental Health, Addiction Facility, Pharmacy, Dentist, Emergency Medical Services, and Public Health Facility.  If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
 
 Form entries, beginning 3/26, ask the Recipient to categorize themselves. We have not yet gotten guidance as to what to do if the Category doesn't match reality. If that happens, place a "C" in the Mod Status column.
 
-6. **Approve**: This is the most-important job of the Data-Moderator. See "What entities qualify as recipients?" below for our guidelines (we define it in only one place, so there is never confusion).  In FindTheMaps-data, we err on the side of permission; we would rather be slightly too-broad with PPE than too-narrow.
+7. **Approve**: This is the most-important job of the Data-Moderator. See "What entities qualify as recipients?" below for our guidelines (we define it in only one place, so there is never confusion).  In FindTheMaps-data, we err on the side of permission; we would rather be slightly too-broad with PPE than too-narrow.
 
 If the Recipient qualifies, which will be the vast majority of Recipients, place an "x" in the Approved column.  If not, remove any "x" that may be present and leave a Google Sheet comment in the cell explaining your reasoning.  Ask in #data Slack if you have questions -- we are happy to help.  
 
-7. **De-Q**  If there is a "Q" in the Mod-Status column for the entry, remove the Q. 
+8. **De-Q**  If there is a "Q" in the Mod-Status column for the entry, remove the Q. 
 
-8. You're **done** with the entry! Thank you! Probabilistic-PPE is on its way to the recipient. Reload the Publish URL (see bottom of this Wiki) to publish it immediately if you wish.
+9. You're **done** with the entry! Thank you! Probabilistic-PPE is on its way to the recipient. Reload the Publish URL (see bottom of this Wiki) to publish it immediately if you wish.
 
 <!--
 <br>
@@ -115,6 +115,11 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 4. **Pushing new entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
 <br>-->
+
+# Update/Removal-Moderator role
+
+These instructions are partially obsolete, as of 3/26. We will update them on 3/26.
+
 
 ## Updating an existing donation site
 If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) says "Edit existing donation site", then 
