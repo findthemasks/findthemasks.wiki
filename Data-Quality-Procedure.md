@@ -10,6 +10,20 @@ If you are new to this process, please read the entire wiki before beginning to 
 
 <br> 
 
+# Moderator Roles:
+
+We have four moderator roles, and many of us switch between them as needs arise.
+
+1. Quick-Moderators watch the incoming Recipient list, and get most of them onto the website immediately.
+
+2. Data-Moderators comb through the Sheet more slowly, verifying the quality of entries, checking the entries for clarity, cleaning up formatting, and ensuring that only qualified Recipients are posted.
+
+3. Update/Removal-Moderators respond quickly to requests for updates of listed information or to remove sites that no longer want donated PPE.
+
+4. De-duplication Moderators remove duplicate and conflicting entries in our records.
+
+
+
 # Quick-Moderator Role
 
 This is a fun and easy role in which we start new moderators. You help hospitals and other recipients get listed for donations immediately. The goal is to get most entries up quickly.
