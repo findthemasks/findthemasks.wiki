@@ -40,9 +40,9 @@ If the Final Address is inconsistent with the "street address for drop-offs", Ci
 
 5. If the recipient looks like a clear candidate for PPE (Hospitals, medical centers, EMS, doctor's office, etc.), place an "x" in the "Approved" column (Column A). Other moderators will handle the subtle cases.  If you're not sure, don't approve them. We want to get obvious recipients up fast.
 
-6. Publish the entry by loading the magic URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
+6. Publish the entry by loading this URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
 
-7. You're done. The site will go live at findthemasks.com within 5 minutes, and donors can get PPE to the recipients.
+7. You're done. The entry will go live at findthemasks.com within 5 minutes, and donors can get PPE to the Recipient.
 
 Thanks to increasing automation, this role should feel really easy much of the time. It is mostly typing "Q" and "x".
 
@@ -85,7 +85,7 @@ If the Recipient qualifies, which will be the vast majority of Recipients, place
 
 7. **De-Q**  If there is a "Q" in the Mod-Status column for the entry, remove the Q. 
 
-8. You're done with the entry! Thank you! Probabilistic-PPE is on its way to the recipient. Reload the magic Publish url (see bottom of this Wiki) to publish it immediately if you wish.
+8. You're **done** with the entry! Thank you! Probabilistic-PPE is on its way to the recipient. Reload the Publish URL (see bottom of this Wiki) to publish it immediately if you wish.
 
 
 <br>
@@ -266,7 +266,7 @@ This is the primary role for moderators. Prioritizing recent changes (Q&D entrie
 
 The Sheet: https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/
 
-The magic server-calling URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
+Publish URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
 
 Onboarding presentation: https://docs.google.com/presentation/d/1-bGxxrCYb75wtYTwKexqDj-ZGRuGDLK0AJxDvdnARIw/edit#slide=id.g71f8891037_0_25
 
