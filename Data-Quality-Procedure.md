@@ -80,7 +80,7 @@ If you have questions at any time, ask in the #data Slack channel, and other mod
 
 5. **Categorize**: We have just added a new field (Column O as of 3 am 3/26) to help us categorize Recipients. As of 3 am on 3/26, the options are Hospital, Outpatient Clinic, Skilled Nursing Facility, Ambulatory Surgical Center, Doctor's Office, Rehab Facility, Mental Health, Addiction Facility, Pharmacy, Dentist, Emergency Medical Services, and Public Health Facility.  If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
 
-Form entries from beginning 3/26 ask the Recipient to categorize themselves. We have not yet gotten guidance as to what to do if the Category doesn't match reality. If that happens, place a "C" in the Mod Status column.
+Form entries, beginning 3/26, ask the Recipient to categorize themselves. We have not yet gotten guidance as to what to do if the Category doesn't match reality. If that happens, place a "C" in the Mod Status column.
 
 6. **Approve**: This is the most-important job of the Data-Moderator. See "What entities qualify as recipients?" below for our guidelines (we define it in only one place, so there is never confusion).  In FindTheMaps-data, we err on the side of permission; we would rather be slightly too-broad with PPE than too-narrow.
 
