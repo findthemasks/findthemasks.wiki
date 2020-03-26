@@ -44,7 +44,7 @@ If the Final Address is inconsistent with the "street address for drop-offs", Ci
 
 7. You're done. The entry will go live at findthemasks.com within 5 minutes, and donors can get PPE to the Recipient.
 
-Thanks to increasing automation, this role should feel really easy much of the time. It is mostly typing "Q" and "x".
+Thanks to increasing automation, this role should feel really easy much of the time. It is mostly typing "Q" and "x", and waiting for new Recipients to submit their information. It is important, because it gets Recipients up quickly.
 
 _If you have extra time_, feel free to work upward from the bottom and correct simple capitalization/spelling errors in entries, in the Name, City, and Drop-off instructions. Don't worry about duplicate entries -- handle them as usual. De-duplicating moderators will handle them.
 
