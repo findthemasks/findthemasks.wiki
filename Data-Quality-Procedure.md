@@ -54,16 +54,19 @@ Please **do** keep an eye on #data Slack, to see if we need to stop publishing (
 
 # Data Moderator Role
 
-1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is of high-quality. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
+<-- 1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is of high-quality. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
 
 Have questions as a moderator? Ask them in the Slack #data channel. 
 
 ***
+-->
 
 # Data-Moderator Role
 
 As a Data-Moderator, you're trying to make our data accurate and clear. A Quick-Moderator (or many people) will have already looked at each entry quickly. If they think it is most-likely a Recipient that should be listed, they have approved it with an "x" in the approval column. If not, they have left that field blank. Your job is to look more-carefully to see whether it should be included, and to make the entry as clear as we can.
+
+If you have questions at any time, ask in the #data Slack channel, and other moderators will help you out!
 
 1. **Google?** If you're not sure about the entry, Google the name and address to try to understand a little bit about the Recipient. Does it look legit? Is the address correct?
 
