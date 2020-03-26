@@ -218,7 +218,9 @@ Scan the relevant Column in Form Responses 1 (Column I, at 2:10pm, 3/25) for "Ed
 If you have questions, ask on #data Slack. We are there for you.  First, do no harm, here. 
 
 
+## Data Cleanup Moderator Role
 
+This is the primary role for moderators. Prioritizing recent changes (Q&D entries, for example)
 
 
 
