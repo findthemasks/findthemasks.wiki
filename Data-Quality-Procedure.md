@@ -14,13 +14,13 @@ If you are new to this process, please read the entire wiki before beginning to 
 
 We have four moderator roles, and many of us switch between them as needs arise.
 
-1. Quick-Moderators watch the incoming Recipient list, and get most of them onto the website immediately.
+1. **Quick-Moderators** watch the incoming Recipient list, and get most of them onto the website immediately.
 
-2. Data-Moderators comb through the Sheet more slowly, verifying the quality of entries, checking the entries for clarity, cleaning up formatting, and ensuring that only qualified Recipients are posted.
+2. **Data-Moderators** comb through the Sheet carefully, verifying the quality of entries, checking the entries for clarity, cleaning up formatting, and ensuring that only qualified Recipients are posted. Most of our time is spent data-moderating.
 
-3. Update/Removal-Moderators respond quickly to requests for updates of listed information or to remove sites that no longer want donated PPE.
+3. **Update/Removal-Moderators** respond quickly to requests for updates of listed information or to remove sites that no longer want donated PPE.
 
-4. De-duplication Moderators remove duplicate and conflicting entries in our records.
+4. **De-duplication Moderators** remove duplicate and conflicting entries in our records.
 
 
 
@@ -54,12 +54,39 @@ Please **do** keep an eye on #data Slack, to see if we need to stop publishing (
 
 # Data Moderator Role
 
-1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
+1. Data Moderators ensure data in each entry is "Publication Ready", which means it is compliant with the schema format and is of high-quality. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
 
 Have questions as a moderator? Ask them in the Slack #data channel. 
 
 ***
+
+# Data-Moderator Role
+
+As a Data-Moderator, you're trying to make our data accurate and clear. A Quick-Moderator (or many people) will have already looked at each entry quickly. If they think it is most-likely a Recipient that should be listed, they have approved it with an "x" in the approval column. If not, they have left that field blank. Your job is to look more-carefully to see whether it should be included, and to make the entry as clear as we can.
+
+1. **Google?** If you're not sure about the entry, Google the name and address to try to understand a little bit about the Recipient. Does it look legit? Is the address correct?
+
+2. **Address** revisit the Final Address field. Does the formatting look correct? Does it point to the right place? Be skeptical. Adjust it if it needs adjusting.
+
+2. **Clean** Clean up the formatting of the listing. Capitalization, punctuation. Feel free to add structure and line-breaks (Ctrl+Enter) to the Drop-off instructions. If instructions are vague, make them clear to the extent that you can. If you are unsure, don't make a change to an instruction.
+
+3. **Link**: If the entry includes a URL, format it nicely with <a href=URLGoesHere>Descriptive Text</a> 
+
+4. **Needs**: Have a look at their PPE needs. Clean up capitalization, punctuation. Add clarity where you can, but only if you are sure.
+
+5. **Categorize**: We have just added a new field (Column O as of 3 am 3/26) to help us categorize Recipients. As of 3 am on 3/26, the options are Hospital, Outpatient Clinic, Skilled Nursing Facility, Ambulatory Surgical Center, Doctor's Office, Rehab Facility, Mental Health, Addiction Facility, Pharmacy, Dentist, Emergency Medical Services, and Public Health Facility.  If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
+
+Form entries from beginning 3/26 ask the Recipient to categorize themselves. We have not yet gotten guidance as to what to do if the Category doesn't match reality. If that happens, place a "C" in the Mod Status column.
+
+6. **Approve**: This is the most-important job of the Data-Moderator. See "What entities qualify as recipients?" below for our guidelines (we define it in only one place, so there is never confusion).  In FindTheMaps-data, we err on the side of permission; we would rather be slightly too-broad with PPE than too-narrow.
+
+If the Recipient qualifies, which will be the vast majority of Recipients, place an "x" in the Approved column.  If not, remove any "x" that may be present and leave a Google Sheet comment in the cell explaining your reasoning.  Ask in #data Slack if you have questions -- we are happy to help.  
+
+7. **De-Q**  If there is a "Q" in the Mod-Status column for the entry, remove the Q. 
+
+8. You're done with the entry! Thank you! Probabilistic-PPE is on its way to the recipient. Reload the magic Publish url (see bottom of this Wiki) to publish it immediately if you wish.
+
 
 <br>
 
@@ -168,7 +195,7 @@ Answer: Combine the information and surface both addresses in the entry that's A
 
 # What entities qualify as recipients?
 
-Any moderator will quickly encounter entries where it is unclear whether or not a recipient needs PPE more than an emergency room or ICU. At present, our guidelines are very permissive. They may change as we get guidance from medical professionals. 
+Moderators will encounter entries where it is unclear whether or not a recipient needs PPE more than an emergency room or ICU. At present, our guidelines are very permissive. They may change as we get guidance from medical professionals. 
 
 Our **no delete** policy means that the status of entries can always be revisited.
 
