@@ -10,6 +10,34 @@ If you are new to this process, please read the entire wiki before beginning to 
 
 <br> 
 
+# Quick-Moderator Role
+
+This is a fun one -- the role in which we start new moderators. You get to help hospitals and other recipients get listed for donations immediately. The goal is to get most entries up quickly.
+
+1. New Recipients appear at the bottom of the Form Responses Google Sheet-tab.
+
+2. When they appear, the "Final Address" field will be blank. A script will fill it in for you. This may take up to ten minutes. It is important to wait -- consistent computer-generated addresses help us to identify duplicates quickly.
+
+3. Compare the "Final Address" field with the "Drop off address", "City", and "State". If they are consistent, then the Final Address is correct. If the Final Address is correct, but there is useful information ("Building B", "Attn: 7th floor", "Attn:Sherlock Holmes", etc.) add it to the "Drop-off instructions" field in a way that makes sense.
+
+If the Final Address is inconsistent with the "street address for drop-offs", City, and State, adjust the Final Address to make it consistent. (Unlike past procedures, there is no longer any need to alter the original information.)
+
+4. Write/paste "Q" into the "Mod Status" column (Column C)
+
+5. If the recipient looks like a clear candidate for PPE (Hospitals, medical centers, EMS, doctor's office, etc.), place an "x" in the "Approved" column (Column A). Other moderators will handle the subtle cases.  If you're not sure, don't approve them. We want to get obvious recipients up fast.
+
+6. Publish the entry by loading the magic URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
+
+7. You're done. The site will go live at findthemasks.com within 5 minutes, and donors can get PPE to the recipients.
+
+Thanks to increasing automation, this role should feel really easy much of the time. It is mostly typing "Q" and "x".  
+
+_If you have extra time_, feel free to work upward from the bottom and correct simple capitalization/spelling errors in entries, in the Name, City, and Drop-off instructions. Don't worry about duplicate entries -- handle them as usual. De-duplicating moderators will handle them.
+
+Please **do** keep an eye on #data Slack, to see if we need to stop publishing (sometimes the devs ask us to stop) and to watch/learn-from the more-experienced moderators.
+
+<br>
+
 # Data Moderator Role
 1. Data Moderators ensure data of each entry is "Publication Ready", which means it's compliant with the schema format and is high-quality before it is published to the site. This involves formatting and verifying addresses of donation sites, deduplicating entries, etc.
 2. When an entry is ready to go live, add a data moderator will add an "x" to the "Approved" column in the [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644).  
@@ -146,25 +174,11 @@ If you're vexed, please ask the on the #data Slack channel for extra opinions.  
 
 3. If you are co-editing with one other moderator on entries that are streaming in, let one address the backlog from the top, while the other jumps to the most-recent entry and work upward.
 
-<br>
+<-- <br>
 
 # Moderator Shift Scheduling
 
-Once we are caught up on our backlog, we are interested in having volunteers to update new entries as they come in. Feel free to sign up for 4-hour blocks. The United States still mostly sleeps at night, so it is okay to let the night-time (~midnight-5 am Pacific) go unmoderated for now.
-
-Shifts (all times Pacific), need two at each time:
-
-Wednesday 3/25 0500-0900:
-
-Wednesday 3/25 0900-1200:
-
-Wednesday 3/25 1200-1500:
-
-Wednesday 3/25 1500-1800:
-
-Wednesday 3/25 1800-2100:
-
-Wednesday 3/25 2100-0000:
+Once we are caught up on our backlog, we are interested in having volunteers to update new entries as they come in. Feel free to sign up for 4-hour blocks. The United States still mostly sleeps at night, so it is okay to let the night-time (~midnight-5 am Pacific) go unmoderated for now. -->
 
 <br>
 
@@ -180,34 +194,12 @@ Address the dupe as usual. Remove the "approved" "x" as the final step, so that 
 
 <br>
 
-# "Quick And Dirty" Moderator Role
 
-This is a fun one, and the role in which we start our new moderators. You get to help hospitals and other recipients get listed for donations immediately. The goal is to get most entries up quickly.
-
-1. New recipients will appear at the bottom of the Form Responses Google Sheet-tab.
-
-2. Look at their address (Column C, as of 1322, 3/25) and the auto-generated address (Column N, as of 1322 3/25). If there is no auto-generated address, wait for one to appear. A script will do it for you.
-
-3. If the auto-generated address looks correct/plausible, copy the auto-generated address and paste it into the "drop-off address" column (Column C, as of 1322 3/25). Be **certain** that you are copying/pasting the right one! If the original address-information is lost here, we will lose that information forever (we're working on a fix to make that safer). If important information is going to be lost ("Service Center", "At curb", etc.), add that information to the "Drop-off description" before pasting in the auto-generated address.
-
-4. Switch to the "moderated" Google-Sheet tab. 
-
-5. Write/paste "Q&D Only" into the "residence" column (Column C, as of 1335 3/25 - we'll change the name/guidance soon). 
-
-6. Now, we'll need your judgement. If the recipient looks like a clear candidate for PPE (Hospitals, medical centers, EMS, doctor's office, etc.), place an "x" in the "Approved" column (Column A). Other moderators will handle the subtle cases.  If you're not sure, don't approve them. We want to get the bulk of them up fast.
-
-7. Publish the entry by loading the magic URL: https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata
-
-8. You're done. The site will go live at findthemasks.com within 5 minutes, and donors can get PPE to the recipients.
-
-_If you have extra time_, feel free to work upward from the bottom and correct simple capitalization/spelling errors in entries, especially in the name of the institution.  Don't worry about duplicate entries -- handle them as usual. De-duplicating moderators will handle them, too.
-
-Please **do** keep an eye on #data Slack, to see if we need to stop publishing (sometimes the devs ask us to stop) and to watch/learn-from the more-experienced moderators -- that'll be you, soon.
 
 
 # Remove/Update Moderator Role
 
-In this role, you'll be trying to keep our listings up to date. On ~3/24, we added a new question for our recipients, asking whether they were requesting a new listing, an updated listing, or that existing listings be removed.
+In this role, you help to keep our listings up to date. On ~3/24, we added a new question for our recipients, asking whether they were requesting a new listing, an updated listing, or that existing listings be removed.
 
 Scan the relevant Column in Form Responses 1 (Column I, at 2:10pm, 3/25) for "Edit an existing site" or "Remove an existing site". When you find a row with one of them, do the following:
 
