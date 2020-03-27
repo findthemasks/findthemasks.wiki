@@ -66,9 +66,9 @@ _If you're not sure about the entry, Google the name and address to try to under
 * **Needs** Have a look at their PPE needs. Clean up capitalization, punctuation. Add clarity where you can but only if you are sure.
 * **Categorize**: We have just added a new field (Column O as of 3 am 3/26) to help us categorize Recipients. 
 
-* As of 3/26, options are: Hospital, Outpatient Clinic, Skilled Nursing Facility, Ambulatory Surgical Center, Doctor's Office, Rehab Facility, Mental Health, Addiction Facility, Pharmacy, Dentist, Emergency Medical Services, and Public Health Facility.  
-* As of 3/26, the form asks for a Recipient category. If that category doesn't match reality. If that happens, place a "C" in the Mod Status column.
-* If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
+    * As of 3/26, options are: Hospital, Outpatient Clinic, Skilled Nursing Facility, Ambulatory Surgical Center, Doctor's Office, Rehab Facility, Mental Health, Addiction Facility, Pharmacy, Dentist, Emergency Medical Services, and Public Health Facility.  
+    * As of 3/26, the form asks for a Recipient category. If that category doesn't match reality. If that happens, place a "C" in the Mod Status column.
+    * If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
 
 2. Approve: This is the most-important job of the Data-Moderator. 
 * If the Recipient qualifies, which will be the vast majority of Recipients, place an "x" in the Approved column (Column A).  If not, remove any "x" that may be present and leave a Google Sheet comment in the cell explaining your reasoning. Ask in #data Slack if you have questions -- we are happy to help.  
