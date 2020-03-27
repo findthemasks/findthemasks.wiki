@@ -1,4 +1,3 @@
-# Data Quality Procedure Wiki
 **Read the entire document first if you are new to the way our data process works. Do not enter/change/etc data in any Google Sheet or Form before reading this wiki.**
 
 ***
