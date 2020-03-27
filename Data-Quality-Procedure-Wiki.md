@@ -126,7 +126,7 @@ Once we are caught up on our backlog, we are interested in having volunteers to 
 
 <br>
  
-**Note that the following sections contain information that is partially obsolete and will be updated on 3/26. 
+## ⚠️ **Note that the following sections contain information that is partially obsolete and will be updated on 3/26.** ⚠️ 
 
 ## Your job as a Remove/Update moderator
 
