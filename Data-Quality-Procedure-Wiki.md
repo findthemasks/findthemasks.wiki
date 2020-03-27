@@ -59,7 +59,7 @@ Data-moderators ensure data in each entry is "Publication Ready", which means it
 
 1. Verify: Look over entries which have been submitted. 
 * **Does the name seem complete?**
-* **Is the address correct?** Does it point to the right place? Be skeptical. Adjust it if it needs adjusting. If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
+* **Is the address correct?** Does it point to the right place? Be skeptical. Adjust it if it needs adjusting. 
 _If you're not sure about the entry, Google the name and address to try to understand a little bit about the Recipient entry._ 
 * **Clean up the formatting** of the listing. Capitalization, punctuation. Feel free to add structure and line-breaks (Ctrl+Enter) to the Drop-off instructions. If instructions are vague, make them clear to the extent that you can. If you are unsure, don't make a change to an instruction.
 * **Link** If the entry includes a URL, format it nicely with <a href=URLGoesHere>Descriptive Text</a> 
@@ -68,6 +68,7 @@ _If you're not sure about the entry, Google the name and address to try to under
 
 * As of 3/26, options are: Hospital, Outpatient Clinic, Skilled Nursing Facility, Ambulatory Surgical Center, Doctor's Office, Rehab Facility, Mental Health, Addiction Facility, Pharmacy, Dentist, Emergency Medical Services, and Public Health Facility.  
 * As of 3/26, the form asks for a Recipient category. If that category doesn't match reality. If that happens, place a "C" in the Mod Status column.
+* If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
 
 2. Approve: This is the most-important job of the Data-Moderator. 
 * If the Recipient qualifies, which will be the vast majority of Recipients, place an "x" in the Approved column (Column A).  If not, remove any "x" that may be present and leave a Google Sheet comment in the cell explaining your reasoning. Ask in #data Slack if you have questions -- we are happy to help.  
