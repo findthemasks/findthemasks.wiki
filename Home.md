@@ -4,7 +4,7 @@ Useful documents:
 
 [[Adding a Hospital]]
 
-[[Data Quality Procedure]]
+[[Data Quality Procedure Wiki]]
 
 [[Geocoding Addresses]]
 
