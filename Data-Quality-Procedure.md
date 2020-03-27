@@ -60,8 +60,8 @@ Data-moderators ensure data in each entry is "Publication Ready", which means it
 1. Verify: Look over entries which have been submitted. 
 * **Does the name seem complete?**
 * **Is the address correct?** Does it point to the right place? Be skeptical. Adjust it if it needs adjusting. 
-_If you're not sure about the entry, Google the name and address to try to understand a little bit about the Recipient entry._ 
-* **Clean up the formatting** of the listing. Capitalization, punctuation. Feel free to add structure and line-breaks (Ctrl+Enter) to the Drop-off instructions. If instructions are vague, make them clear to the extent that you can. If you are unsure, don't make a change to an instruction.
+_If you're not sure about the entry, Google the name and address to try to understand a little bit about the Recipient entry._   There is no need to correct any capitalization in the "Street" or "City" fields.
+* **Clean up the formatting** of the Drop-off instructions. Capitalization, punctuation. Feel free to add structure and line-breaks (Ctrl+Enter) to the Drop-off instructions. If instructions are vague, make them clear to the extent that you can. If you are unsure, don't make a change to an instruction.
 * **Link** If the entry includes a URL, format it nicely with <a href=URLGoesHere>Descriptive Text</a> 
 * **Needs** Have a look at their PPE needs. Clean up capitalization, punctuation. Add clarity where you can but only if you are sure.
 * **Categorize**: We have just added a new field (Column O as of 3 am 3/26) to help us categorize Recipients. 
