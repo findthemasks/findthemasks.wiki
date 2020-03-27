@@ -29,7 +29,7 @@ This is a fun and easy role in which we start new moderators. You help hospitals
 
 1. New Recipients appear at the bottom of the Form Responses Google Sheet-tab.
 
-2. When they appear, the "Final Address" field will be blank. A script will fill it in for you. This may take up to ten minutes. It is important to wait -- consistent computer-generated addresses help us to identify duplicates quickly.
+2. When they appear, the "Final Address" field will be blank. A script that runs once / minute will fill it in for you. It is important to wait for this to be filled in -- consistent computer-generated addresses help us to identify duplicates quickly.
 
 3. Compare the "Final Address" field with the "Drop off address", "City", and "State". 
 
