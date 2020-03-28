@@ -89,11 +89,9 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 1. **Review data in the entry and make it "Publication-Ready"**, which means it's compliant with the schema format and is high-quality before it is published to the site. See [Entry Formatting section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#entry-formatting-publication-ready) below for details.
 
-2. **Check entry for duplicates.** See [Finding Duplicate Entries section](https://github.com/r-pop/findthemasks/wiki/Data-Quality-Procedure#finding-duplicate-entries) below for details on how to find duplicates and determine the best way to update, augment or align data. 
+2. **Approve entry to go-live.** If no duplicate entry is found & the entry is "Publication-Ready", then add an "x" to the "Approved" column on that sheet.
 
-3. **Approve entry to go-live.** If no duplicate entry is found & the entry is "Publication-Ready", then add an "x" to the "Approved" column on that sheet.
-
-* If an entry is not ready to go live or requires extra attention/discussion, add a Google Sheets Comment on the associated "Approved" column cell explaining the issue. i.e. "Malformed", "Cannot resolve address" etc. 
+* If you decide that an entry should not be published for some reason, add a letter to the "Why not published" column: "D" for dupe, "N" for not-approved organization, or "G" for garbage if the data is bad.  Don't worry too much about which letter to use if it's a gray area.  If unsure, add a "?" and a comment so that others can take a look.
 
 4. **Pushing new entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
