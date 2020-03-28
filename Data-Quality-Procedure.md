@@ -15,7 +15,7 @@ The following explains how data you enter to the Google Form uploads to the site
 
 We have four moderator roles. Many of us switch between these roles as needed.
 
-*  **Quick-Moderators** manage the approval of new locations that need supplies onto the live site. We watch the incoming recipient list and list most of them onto the website immediately. 
+*  **Quick-Moderators** manage the approval of new locations that need supplies onto the live site. We watch the incoming recipient list and list most of them onto the website immediately. [Instructions for quick-moderators](https://github.com/findthemasks/findthemasks/wiki/Data-Quality-Procedure#your-job-as-a-quick-moderator)
 
 * **Data-Moderators** comb through the Sheet carefully, verifying the quality of entries, checking the entries for clarity, cleaning up formatting, and ensuring that only qualified recipients are posted. 
 
