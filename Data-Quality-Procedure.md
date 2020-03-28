@@ -17,7 +17,7 @@ We have four moderator roles. Many of us switch between these roles as needed.
 
 *  **Quick-Moderators** manage the approval of new locations that need supplies onto the live site. We watch the incoming recipient list and list most of them onto the website immediately. [Instructions for quick-moderators](https://github.com/findthemasks/findthemasks/wiki/Data-Quality-Procedure#your-job-as-a-quick-moderator)
 
-* **Data-Moderators** comb through the Sheet carefully, verifying the quality of entries, checking the entries for clarity, cleaning up formatting, and ensuring that only qualified recipients are posted. 
+* **Data-Moderators** comb through the Sheet carefully, verifying the quality of entries, checking the entries for clarity, cleaning up formatting, and ensuring that only qualified recipients are posted. [Instructions for data-moderators](https://github.com/findthemasks/findthemasks/wiki/Data-Quality-Procedure#your-job-as-a-data-moderator)
 
 * **Update/Removal-Moderators** respond quickly to requests for updates of listed information or to remove sites that no longer want donated [PPE](https://en.wikipedia.org/wiki/Personal_protective_equipment).
 
