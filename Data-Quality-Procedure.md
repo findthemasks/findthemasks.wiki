@@ -101,7 +101,7 @@ These instructions were last updated on March 28, 10 a.m. PDT
 
 ### Using the Dupe Locations tab and filter view
 
-If 2+ entries have an exact-location match AND they are approved, then they will appear at the top of the Dupe Locations Google Sheet tab.
+If 2+ entries have an exact-location match AND they are approved, then they will appear at the top of the Dupe Locations Google Sheet tab.  Note that due to the wackiness of filter views, only one person can act as de-dupe moderator at a time.
 
 1. Go to the Dupe locations tab.  If any row has a count = 2, note the first part of that address .  e.g. "580 West 8th Street".  (You can either jot this down or keep it in your head.)
 2. Go to the [de-duping filter view](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507&fvid=2102522714)
