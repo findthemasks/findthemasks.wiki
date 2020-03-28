@@ -159,32 +159,30 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 ## Your job as a De-duplicator Moderator
 
-As of 3/26, these instructions are partially-obsolete. We will update them on 3/26.
+These instructions were updated on March 28, 10 a.m. PDT
 
 ### Using the Dupe Addresses and Dupe Names Sheet-tab tools
 
-Removing duplicates and updating entries is time-consuming work -- our amazing devs worked up a SQL query that detects a lot of them for us. They work as follows:
-
-IF 2+ entries have an exact-address (or name) match AND they are approved, then they will appear at the top of the Dupe Addresses (Names) Google Sheet tabs.
-
-When a dupe is identified, Ctrl+F search for the address within the "moderated" tab to learn about the duplicated entries. Searching for the street-address alone can sometimes turn up more dupes. 
-
-Address the dupe as usual. Remove the "approved" "x" as the final step, so that the dupe-detector can help moderators come back if the dupe isn't fully addressed.
+If 2+ entries have an exact-location match AND they are approved, then they will appear at the top of the Dupe Locations Google Sheet tab.
 
 <br>
 
-1. Search the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507) for a unique substring of the recipient name, address or other unique identifier to look for duplicates.
-2. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
+1. Go to the [de-duping filter view](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507&fvid=2102522714)
+2. Click on the filter icon next to 'Final Address'
+3. Click on 'clear'
+4. In the search box, type the first few characters of the address that was listed in the 'Dupe locations' tab.
+5.  Put checks next to the addresses that are similar (you may see 'Avenue' and 'Ave').
+6. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
 * If the new entry's information is better than the previous entry, then 
-   * find the new entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644)
    * add an "x" to the "Approved" column for the new entry
    * remove the "x" from the previous entry
+   * add a 'D' in the 'Why not published' column.
    * leave the following comment on the previous entry's approved cell: "Superseded by [ROW #]"
 
 * If the previous entry's information is better than the new entry, then
-   * find the new entry in [Moderated sub-sheet](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=904392644)
    * leave the "Approved" column for the new entry blank
-   * leave the following comment on the previous entry's approved cell: "Duplicate of [ROW #]" 
+   * add a 'D' in the 'Why not published' column.  
+   * leave the following comment on the previous entry's approved cell: "Duplicate of [ROW #]"
 
 #### Q: What if the duplicate entries have different drop off addresses? (and neither record seems to have better info than the other)
 Answer: Combine the information and surface both addresses in the entry that's Approved. See Row 1155 for example. 
