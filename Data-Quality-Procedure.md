@@ -21,7 +21,7 @@ We have four moderator roles. Many of us switch between these roles as needed.
 
 * **Update/Removal-Moderators** respond quickly to requests for updates of listed information or to remove sites that no longer want donated [PPE](https://en.wikipedia.org/wiki/Personal_protective_equipment).
 
-* **De-duplication Moderators** remove duplicate and conflicting entries in our records.
+* **De-duplication Moderators** remove duplicate and conflicting entries in our records.  [Instructions for de-dup moderators](https://github.com/findthemasks/findthemasks/wiki/Data-Quality-Procedure#your-job-as-a-de-duplicator-moderator)
 
 ## Your job as a Quick-moderator
 
