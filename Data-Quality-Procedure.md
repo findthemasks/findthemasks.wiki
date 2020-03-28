@@ -95,6 +95,36 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 4. **Pushing new entries to the website.** When the entry is ready to go, **load this URL**: [https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata](https://us-central1-findthemasks.cloudfunctions.net/reloadsheetdata). The new entry will go live within 5 minutes.
 
+## Your job as a De-duplicator Moderator
+
+These instructions were last updated on March 28, 10 a.m. PDT
+
+### Using the Dupe Addresses and Dupe Names Sheet-tab tools
+
+If 2+ entries have an exact-location match AND they are approved, then they will appear at the top of the Dupe Locations Google Sheet tab.
+
+<br>
+
+1. Go to the [de-duping filter view](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507&fvid=2102522714)
+2. Click on the filter icon next to 'Final Address'
+3. Click on 'clear'
+4. In the search box, type the first few characters of the address that was listed in the 'Dupe locations' tab.
+5.  Put checks next to the addresses that are similar (you may see 'Avenue' and 'Ave').
+6. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
+* If the new entry's information is better than the previous entry, then 
+   * add an "x" to the "Approved" column for the new entry
+   * remove the "x" from the previous entry
+   * add a 'D' in the 'Why not published' column.
+   * leave the following comment on the previous entry's approved cell: "Superseded by [ROW #]"
+
+* If the previous entry's information is better than the new entry, then
+   * leave the "Approved" column for the new entry blank
+   * add a 'D' in the 'Why not published' column.  
+   * leave the following comment on the previous entry's approved cell: "Duplicate of [ROW #]"
+
+#### Q: What if the duplicate entries have different drop off instructions? (and neither record seems to have better info than the other)
+Answer: Combine the information and surface both instructions in the entry that's Approved. See Row 1155 for example. 
+
 <br>
 
 ## Useful Links: 
@@ -156,36 +186,6 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 ⚠️ **Never delete an entry! Never delete a row!** Entries are referred to by their row numbers. ⚠️
 
-
-## Your job as a De-duplicator Moderator
-
-These instructions were updated on March 28, 10 a.m. PDT
-
-### Using the Dupe Addresses and Dupe Names Sheet-tab tools
-
-If 2+ entries have an exact-location match AND they are approved, then they will appear at the top of the Dupe Locations Google Sheet tab.
-
-<br>
-
-1. Go to the [de-duping filter view](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507&fvid=2102522714)
-2. Click on the filter icon next to 'Final Address'
-3. Click on 'clear'
-4. In the search box, type the first few characters of the address that was listed in the 'Dupe locations' tab.
-5.  Put checks next to the addresses that are similar (you may see 'Avenue' and 'Ave').
-6. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
-* If the new entry's information is better than the previous entry, then 
-   * add an "x" to the "Approved" column for the new entry
-   * remove the "x" from the previous entry
-   * add a 'D' in the 'Why not published' column.
-   * leave the following comment on the previous entry's approved cell: "Superseded by [ROW #]"
-
-* If the previous entry's information is better than the new entry, then
-   * leave the "Approved" column for the new entry blank
-   * add a 'D' in the 'Why not published' column.  
-   * leave the following comment on the previous entry's approved cell: "Duplicate of [ROW #]"
-
-#### Q: What if the duplicate entries have different drop off addresses? (and neither record seems to have better info than the other)
-Answer: Combine the information and surface both addresses in the entry that's Approved. See Row 1155 for example. 
 
 <br>
 
