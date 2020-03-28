@@ -99,18 +99,19 @@ If Column I in the [Form-Responses 1 sub-sheet](https://docs.google.com/spreadsh
 
 These instructions were last updated on March 28, 10 a.m. PDT
 
-### Using the Dupe Addresses and Dupe Names Sheet-tab tools
+### Using the Dupe Locations tab and filter view
 
 If 2+ entries have an exact-location match AND they are approved, then they will appear at the top of the Dupe Locations Google Sheet tab.
 
 <br>
 
-1. Go to the [de-duping filter view](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507&fvid=2102522714)
-2. Click on the filter icon next to 'Final Address'
-3. Click on 'clear'
-4. In the search box, type the first few characters of the address that was listed in the 'Dupe locations' tab.
-5.  Put checks next to the addresses that are similar (you may see 'Avenue' and 'Ave').
-6. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
+1. Go to the Dupe locations tab.  If any row has a count = 2, note the first part of that address .  e.g. "580 West 8th Street".  (You can either jot this down or keep it in your head.)
+2. Go to the [de-duping filter view](https://docs.google.com/spreadsheets/d/1GwP7Ly6iaqgcms0T80QGCNW4y2gJ7tzVND2CktFqnXM/edit#gid=2027792507&fvid=2102522714)
+3. Click on the filter icon next to 'Final Address'
+4. Click on 'clear'
+5. In the search box, type the first few characters of the address that was listed in the 'Dupe locations' tab.
+6.  Put checks next to the addresses that are similar (you may see 'Avenue' and 'Ave').
+7. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
 * If the new entry's information is better than the previous entry, then 
    * add an "x" to the "Approved" column for the new entry
    * remove the "x" from the previous entry
