@@ -111,6 +111,7 @@ If 2+ entries have an exact-location match AND they are approved, then they will
 4. Click on 'clear'
 5. In the search box, type the first few characters of the address that was listed in the 'Dupe locations' tab.
 6.  Put checks next to the addresses that are similar (you may see 'Avenue' and 'Ave').
+
 7. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
 * If the new entry's information is better than the previous entry, then 
    * add an "x" to the "Approved" column for the new entry
