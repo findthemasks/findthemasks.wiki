@@ -37,7 +37,7 @@ This is a fun and easy role in which we start new moderators. You help hospitals
 
 * If the Final Address is inconsistent with the "street address for drop-offs", City, and State, adjust the Final Address to make it consistent. (Unlike past procedures, there is no longer any need to alter the original information.)
 
-4. Put a Q (for "Quick") into the "Mod Status" column (Column C)
+4. Put an F (for "Fast") into the "Mod Status" column (Column D).
 
 5. If the Recipient looks like a clear candidate for PPE (i.e. hospitals, medical centers, EMS, doctor's offices, etc.), place an "x" in the "Approved" column (Column A). If you're not sure if the Recipient is a candidate, **do not** approve them. We want to get obvious recipients up fast and other moderators will handle ambiguous Recipients. 
 
@@ -45,7 +45,7 @@ This is a fun and easy role in which we start new moderators. You help hospitals
 
 7. You're done. The entry will go live at findthemasks.com within 5 minutes.
 
-Thanks to increasing automation, this role can be fun and easy. Your job will be to type "Q" and "x" to approve Recipients and wait for new Recipients to submit their information. You're helping get donors information as fast as possible, which is vital during this global pandemic. 
+Thanks to increasing automation, this role can be fun and easy. Your job will be to type "F" and "x" to approve Recipients and wait for new Recipients to submit their information. You're helping get donors information as fast as possible, which is vital during this global pandemic. 
 
 _If you have extra time_, feel free to work upward from the bottom and correct simple capitalization/spelling errors in entries, in the Name, City, and Drop-off instructions. Don't worry about duplicate entries -- handle them as usual. De-duplicating moderators will handle them.
 
@@ -73,9 +73,7 @@ _If you're not sure about the entry, Google the name and address to try to under
 2. Approve: This is the most-important job of the Data-Moderator. 
 * If the Recipient qualifies, which will be the vast majority of Recipients, place an "x" in the Approved column (Column A).  If not, remove any "x" that may be present and leave a Google Sheet comment in the cell explaining your reasoning. Ask in #data Slack if you have questions -- we are happy to help.  
 
-3. De-Q:  If there is a "Q" in the Mod-Status column for the entry, remove the Q. 
-
-4. Reload the Publish URL (see bottom of this document) to publish it immediately if you wish.
+3. Reload the Publish URL (see bottom of this document) to publish it immediately if you wish.
 
 Have questions as a data-moderator? Ask them in the Slack #data channel. [Join the Slack here.](https://join.slack.com/t/findthemasks/shared_invite/zt-czdjjznp-p8~9oKuXtV_gn7wEBZGGoA) 
 
