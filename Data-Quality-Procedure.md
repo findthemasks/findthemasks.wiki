@@ -71,9 +71,11 @@ _If you're not sure about the entry, Google the name and address to try to under
     * If the name of the Recipient is an institution, but the address is a residence, append "- Residence", like "Outpatient Clinic - Residence".  If none of these options apply, write Other.
 
 2. Approve: This is the most-important job of the Data-Moderator. 
-* If the Recipient qualifies, which will be the vast majority of Recipients, place an "x" in the Approved column (Column A).  If not, remove any "x" that may be present and leave a Google Sheet comment in the cell explaining your reasoning. Ask in #data Slack if you have questions -- we are happy to help.  
+* If the Recipient qualifies, which will be the vast majority of Recipients, place an "x" in the Approved column (Column A).  If not, remove any "x" that may be present and add a letter-code to column B ("Reason not published"). Ask in #data Slack if you have questions -- we are happy to help.  
 
-3. Reload the Publish URL (see bottom of this document) to publish it immediately if you wish.
+3. Update "Mod Status" field: add an "M" to column D.
+
+4. Reload the Publish URL (see bottom of this document) to publish it immediately if you wish.
 
 Have questions as a data-moderator? Ask them in the Slack #data channel. [Join the Slack here.](https://join.slack.com/t/findthemasks/shared_invite/zt-czdjjznp-p8~9oKuXtV_gn7wEBZGGoA) 
 
