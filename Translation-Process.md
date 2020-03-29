@@ -1,7 +1,7 @@
 #findthemasks is using Smartling's translation platform and [Github Integration](https://help.smartling.com/hc/en-us/articles/360008152513-GitHub-Connector-Overview) to facilitate translations of `public/i18n/en.json`.
 
 ### Developer workflow
-1. As you make changes to strings while adding a feature or fixing a bug, update them in `public/i18n/en.json`, and then push a branch and open a PR to master.
+1. As you make changes to strings while adding a feature or fixing a bug, update them in `public/i18n/en.json`, and then push a branch and open a PR to master. You can also add a description of the string in `public/i18n/qqq.json`.
 1. As soon as you open the PR, Smartling will automatically import the strings, machine translate them, and then push a new branch to this repo with new versions of all the target language files, e.g. `fr.json`, `de.json`, `it.json`
 1. You can merge the PR into your branch before merging to master.
 
