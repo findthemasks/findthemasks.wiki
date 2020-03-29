@@ -33,9 +33,11 @@ This is a fun and easy role in which we start new moderators. You help hospitals
 
 3. Compare the "Final Address" field with the "Drop off address", "City", and "State". 
 
-* If they are the same, then the Final Address is correct. If the Final Address is correct, but there is useful information ("Building B", "Attn: 7th floor", "Attn:Sherlock Holmes", etc.) add it to the "Drop-off instructions" field in a way that makes sense.
+  * If they look functionally the same, then the Final Address is correct. If the "Street Address for Dropoff" field contains information that has been stripped from the Final Address ("Building B", "Attn: 7th floor", "Attn:Sherlock Holmes", etc.) add it to the "Drop-off instructions" field in a way that makes sense.
 
-* If the Final Address is inconsistent with the "street address for drop-offs", City, and State, adjust the Final Address to make it consistent. (Unlike past procedures, there is no longer any need to alter the original information.)
+  * If the "Final Address" is not a complete address (missing street, city, or state in US), either fix the address or, if insufficient info was provided by the submitter, do not approve.
+
+  * If you notice any typos in the "Street Address for Dropoff" field, you can fix them up, then delete the "Final Address" field.  (It will repopulate automatically.)
 
 4. Put an F (for "Fast") into the "Mod Status" column (Column D).
 
