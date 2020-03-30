@@ -38,14 +38,14 @@ Italy
 * [Italy data](https://drive.google.com/open?id=1YHt6G1ghcXrRqXflevxHAwg2XOXmG2Cym6nSS5vXe7Q)
 <br><br>
 
-Egypt - Tarek
-Morocco - Tarek
-Portugal - Jenny's friend
-Poland - Simon?
-Russia, Ukraine  - Elena?
+Egypt - Tarek<br>
+Morocco - Tarek<br>
+Portugal - Jenny's friend<br>
+Poland - Simon?<br>
+Russia, Ukraine  - Elena?<br><br>
 
-Translation software : Smartling - Nate with JC
-Compiling data forms - Susan
-IT - Graeme 
-Data - Catherine & Charlie with Rehan
+Translation software : Smartling - Nate with JC<br>
+Compiling data forms - Susan<br>
+IT - Graeme <br>
+Data - Catherine & Charlie with Rehan<br>
 
