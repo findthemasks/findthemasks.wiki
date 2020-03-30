@@ -23,7 +23,7 @@ UK
 * [UK data](https://drive.google.com/open?id=1qPUdGOEZl-c8sQ6Vlm7h48OZScBOVGjzz88AyGCQvEc)
 <br><br>
 
-Germany - _Eva_ with _Elena_
+Germany - _Eva with Elena_
 * [Germany form DE ](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
 * [Germany data](https://drive.google.com/open?id=1qiR4JRvPrbOwlPnEXCoUFWpfZtV9xadjBTCOhVy-dJM)
 <br><br>
@@ -38,14 +38,14 @@ Italy
 * [Italy data](https://drive.google.com/open?id=1YHt6G1ghcXrRqXflevxHAwg2XOXmG2Cym6nSS5vXe7Q)
 <br><br>
 
-Egypt - Tarek<br>
-Morocco - Tarek<br>
-Portugal - Jenny's friend<br>
-Poland - Simon?<br>
-Russia, Ukraine  - Elena?<br><br>
+Egypt - _Tarek?_<br>
+Morocco - _Tarek?_<br>
+Portugal - _Jenny's friend_<br>
+Poland - _Simon_<br>
+Russia, Ukraine  - _Elena?_<br><br>
 
-Translation software : Smartling - Nate with JC<br>
-Compiling data forms - Susan<br>
-IT - Graeme <br>
-Data - Catherine & Charlie with Rehan<br>
+Translation software : Smartling - _Nate with JC_<br>
+Compiling data forms - _Susan_<br>
+IT - _Graeme_ <br>
+Data - _Catherine & Charlie with Rehan_<br>
 
