@@ -1,5 +1,4 @@
-For every country there will be the national languages and english:	
-<br><br>
+
 
 Canada - _Linda_
 * [Canada form EN](https://drive.google.com/open?id=1MRI9FEZIlCXjpi-ULarMPNLARFAtHONOJcSWDyA3iak)
