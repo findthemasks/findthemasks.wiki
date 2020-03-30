@@ -6,7 +6,7 @@ Canada - _Linda_
 * [Canada from FR](https://drive.google.com/open?id=1Epb0OeSgqvVRYj0gEgzuB9_ngUfpydt-URluxGHzvV8)
 * [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) doesn't include the results of the FR form yet <br><br>
 
-France - Jenny with Theo, Elena
+France - _Jenny_ with _Theo_, _Elena_
 * [French form EN](https://drive.google.com/open?id=1nyejh2JL0YtOkMw87UtMDKXY8oVcJQnfEyusGjNVpmA)
 * [French form FR](https://drive.google.com/open?id=1WCevDFBh-p0cryRKpfCt716BrwIYhoTIq6CscnaQCCY)
 * [French data](https://docs.google.com/spreadsheets/d/1YGWlGPOfJFEsUP6VTFCVohlsHxKMYA5HppatbLwNBVk/edit?usp=sharing)<br><br>
@@ -23,12 +23,12 @@ UK
 * [UK data](https://drive.google.com/open?id=1qPUdGOEZl-c8sQ6Vlm7h48OZScBOVGjzz88AyGCQvEc)
 <br><br>
 
-Germany - Eva with Elena
+Germany - _Eva_ with _Elena_
 * [Germany form DE ](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
 * [Germany data](https://drive.google.com/open?id=1qiR4JRvPrbOwlPnEXCoUFWpfZtV9xadjBTCOhVy-dJM)
 <br><br>
 
-Spain - Loubna
+Spain - _Loubna_
 * [Spain form ES](https://drive.google.com/open?id=1ctcw5qnVonr5MxSZ9VqHZnDADWRRsGQ1C0BxHm5UVfI)
 * [Spain data](https://drive.google.com/open?id=1S3FO5gmXUvQdsGXjC0hBSUxBJZoaUzy1ctylTjUGOlM)
 <br><br>
