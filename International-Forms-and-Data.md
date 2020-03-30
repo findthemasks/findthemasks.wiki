@@ -1,20 +1,51 @@
 For every country there will be the national languages and english:	
 <br><br>
 
+Canada - Linda
 * [Canada form EN](https://drive.google.com/open?id=1MRI9FEZIlCXjpi-ULarMPNLARFAtHONOJcSWDyA3iak)
 * [Canada from FR](https://drive.google.com/open?id=1Epb0OeSgqvVRYj0gEgzuB9_ngUfpydt-URluxGHzvV8)
 * [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) doesn't include the results of the FR form yet <br><br>
 
+France - Jenny with Theo, Elena
 * [French form EN](https://drive.google.com/open?id=1nyejh2JL0YtOkMw87UtMDKXY8oVcJQnfEyusGjNVpmA)
 * [French form FR](https://drive.google.com/open?id=1WCevDFBh-p0cryRKpfCt716BrwIYhoTIq6CscnaQCCY)
 * [French data](https://docs.google.com/spreadsheets/d/1YGWlGPOfJFEsUP6VTFCVohlsHxKMYA5HppatbLwNBVk/edit?usp=sharing)<br><br>
 
+Switzerland
 * [Switzerland form EN](https://drive.google.com/open?id=1iIS_6kp2gOV7oBhVRVUXbGMNY1vbmPeCw8E3fq3eskQ)
 * [Switzerland form DE](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
 * [Switzerland form FR](https://drive.google.com/open?id=1lZ1zepAjRFu4GZyP9yW_Wfas3mUChcZc0Z8Y46eI3M8)
 * [Switzerland form IT](https://drive.google.com/open?id=1E_X9JJcMCJAg69imKsrTTItbnKPcALq3o8vV99st3hs)
 * [Switzerland data](https://drive.google.com/open?id=1mFbEzrWW8XLfrkAL0eCzGd1pCVNl6-QUxkoeubtdbPI) doesn't include EN <br><br>
 
+UK
 * [UK form EN](https://drive.google.com/open?id=11u77lVmIAt-B0245uD09UXEFV7XNSJo4op_DhoS5kfY)
+* [UK data](https://drive.google.com/open?id=1qPUdGOEZl-c8sQ6Vlm7h48OZScBOVGjzz88AyGCQvEc)
+<br><br>
 
+Germany - Eva with Elena
+* [Germany form DE ](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
+* [Germany data](https://drive.google.com/open?id=1qiR4JRvPrbOwlPnEXCoUFWpfZtV9xadjBTCOhVy-dJM)
+<br><br>
+
+Spain - Loubna
+[Spain form ES](https://drive.google.com/open?id=1ctcw5qnVonr5MxSZ9VqHZnDADWRRsGQ1C0BxHm5UVfI)
+[Spain data](https://drive.google.com/open?id=1S3FO5gmXUvQdsGXjC0hBSUxBJZoaUzy1ctylTjUGOlM)
+<br><br>
+
+Italy
+[Italy form IT](https://drive.google.com/open?id=19HDfBSo4tOdV_gBWamCyR2MAogc5x24iG43WftiODGQ)
+[Italy data](https://drive.google.com/open?id=1YHt6G1ghcXrRqXflevxHAwg2XOXmG2Cym6nSS5vXe7Q)
+<br><br>
+
+Egypt - Tarek
+Morocco - Tarek
+Portugal - Jenny's friend
+Poland - Simon?
+Russia, Ukraine  - Elena?
+
+Translation software : Smartling - Nate with JC
+Compiling data forms - Susan
+IT - Graeme 
+Data - Catherine & Charlie with _Rehana _
 
