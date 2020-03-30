@@ -4,7 +4,7 @@ For every country there will be the national languages and english:
 Canada - _Linda_
 * [Canada form EN](https://drive.google.com/open?id=1MRI9FEZIlCXjpi-ULarMPNLARFAtHONOJcSWDyA3iak)
 * [Canada from FR](https://drive.google.com/open?id=1Epb0OeSgqvVRYj0gEgzuB9_ngUfpydt-URluxGHzvV8)
-* [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) doesn't include the results of the FR form yet <br><br>
+* [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) - doesn't include the results of the FR form yet <br><br>
 
 France - _Jenny with Theo, Elena_
 * [French form EN](https://drive.google.com/open?id=1nyejh2JL0YtOkMw87UtMDKXY8oVcJQnfEyusGjNVpmA)
@@ -16,7 +16,7 @@ Switzerland
 * [Switzerland form DE](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
 * [Switzerland form FR](https://drive.google.com/open?id=1lZ1zepAjRFu4GZyP9yW_Wfas3mUChcZc0Z8Y46eI3M8)
 * [Switzerland form IT](https://drive.google.com/open?id=1E_X9JJcMCJAg69imKsrTTItbnKPcALq3o8vV99st3hs)
-* [Switzerland data](https://drive.google.com/open?id=1mFbEzrWW8XLfrkAL0eCzGd1pCVNl6-QUxkoeubtdbPI) doesn't include EN <br><br>
+* [Switzerland data](https://drive.google.com/open?id=1mFbEzrWW8XLfrkAL0eCzGd1pCVNl6-QUxkoeubtdbPI) - doesn't include EN <br><br>
 
 UK
 * [UK form EN](https://drive.google.com/open?id=11u77lVmIAt-B0245uD09UXEFV7XNSJo4op_DhoS5kfY)
@@ -46,6 +46,7 @@ Russia, Ukraine  - _Elena?_<br><br>
 
 Translation software : Smartling - _Nate with JC_<br>
 Compiling data forms - _Susan_<br>
-IT - _Graeme_ <br>
 Data - _Catherine & Charlie with Rehan_<br>
+CTO - _Graeme_ <br>
+Mastermind - _Rachel_
 
