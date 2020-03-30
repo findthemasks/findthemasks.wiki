@@ -29,13 +29,13 @@ Germany - Eva with Elena
 <br><br>
 
 Spain - Loubna
-[Spain form ES](https://drive.google.com/open?id=1ctcw5qnVonr5MxSZ9VqHZnDADWRRsGQ1C0BxHm5UVfI)
-[Spain data](https://drive.google.com/open?id=1S3FO5gmXUvQdsGXjC0hBSUxBJZoaUzy1ctylTjUGOlM)
+* [Spain form ES](https://drive.google.com/open?id=1ctcw5qnVonr5MxSZ9VqHZnDADWRRsGQ1C0BxHm5UVfI)
+* [Spain data](https://drive.google.com/open?id=1S3FO5gmXUvQdsGXjC0hBSUxBJZoaUzy1ctylTjUGOlM)
 <br><br>
 
 Italy
-[Italy form IT](https://drive.google.com/open?id=19HDfBSo4tOdV_gBWamCyR2MAogc5x24iG43WftiODGQ)
-[Italy data](https://drive.google.com/open?id=1YHt6G1ghcXrRqXflevxHAwg2XOXmG2Cym6nSS5vXe7Q)
+* [Italy form IT](https://drive.google.com/open?id=19HDfBSo4tOdV_gBWamCyR2MAogc5x24iG43WftiODGQ)
+* [Italy data](https://drive.google.com/open?id=1YHt6G1ghcXrRqXflevxHAwg2XOXmG2Cym6nSS5vXe7Q)
 <br><br>
 
 Egypt - Tarek
@@ -47,5 +47,5 @@ Russia, Ukraine  - Elena?
 Translation software : Smartling - Nate with JC
 Compiling data forms - Susan
 IT - Graeme 
-Data - Catherine & Charlie with _Rehana _
+Data - Catherine & Charlie with Rehan
 
