@@ -43,7 +43,7 @@ Portugal - _Claudia_<br>
 <br><br>
 
 Austria
-* [Austria form GE](https://docs.google.com/forms/d/e/1FAIpQLSeUzUPg9KZAQbMRCYV4ZrOI2hJ3RJ0oqp73XIIBlZjC1shGSA/viewform)
+* [Austria form DE](https://docs.google.com/forms/d/e/1FAIpQLSeUzUPg9KZAQbMRCYV4ZrOI2hJ3RJ0oqp73XIIBlZjC1shGSA/viewform)
 * [Austria data](https://drive.google.com/open?id=19gKSyKmT4yU7F32R3lBM6p0rmMJXusX_uMYDq1CMTIo)
 <br><br>
 
