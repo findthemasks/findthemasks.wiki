@@ -38,8 +38,9 @@ Italy
 <br><br>
 
 Portugal - _Claudia_<br>
-* 
-
+* [Portugal form PT](https://drive.google.com/open?id=1IAKdAdJVhkOuMBFWpoa5rp0l0HwUbzCxrt9vq8g8Evk)
+* [Portugal data](https://drive.google.com/open?id=1QnyjUUBT_P476dEl0WfQwVnW15Ie7ogty7DiOkMhHLo)
+<br><br>
 
 Egypt - _Tarek?_<br>
 Morocco - _Tarek?_<br>
