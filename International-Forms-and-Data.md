@@ -5,7 +5,7 @@ Canada - _Linda_
 * [Canada from FR](https://drive.google.com/open?id=1Epb0OeSgqvVRYj0gEgzuB9_ngUfpydt-URluxGHzvV8)
 * [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) - doesn't include the results of the FR form yet <br><br>
 
-France - _Jenny with Theo, Elena, Delaney_
+France - _Jenny with Theo, Elena, Delaney, Delaney's friend_
 * [French form EN](https://drive.google.com/open?id=1nyejh2JL0YtOkMw87UtMDKXY8oVcJQnfEyusGjNVpmA)
 * [French form FR](https://drive.google.com/open?id=1WCevDFBh-p0cryRKpfCt716BrwIYhoTIq6CscnaQCCY)
 * [French data](https://docs.google.com/spreadsheets/d/1YGWlGPOfJFEsUP6VTFCVohlsHxKMYA5HppatbLwNBVk/edit?usp=sharing)<br><br>
@@ -27,7 +27,7 @@ Germany - _Eva with Elena_
 * [Germany data](https://drive.google.com/open?id=1qiR4JRvPrbOwlPnEXCoUFWpfZtV9xadjBTCOhVy-dJM)
 <br><br>
 
-Spain - _Loubna with Delaney_
+Spain - _Loubna with Delaney, Delaney's friend_
 * [Spain form ES](https://drive.google.com/open?id=1ctcw5qnVonr5MxSZ9VqHZnDADWRRsGQ1C0BxHm5UVfI)
 * [Spain data](https://drive.google.com/open?id=1S3FO5gmXUvQdsGXjC0hBSUxBJZoaUzy1ctylTjUGOlM)
 <br><br>
@@ -41,6 +41,14 @@ Portugal - _Claudia_<br>
 * [Portugal form PT](https://drive.google.com/open?id=1IAKdAdJVhkOuMBFWpoa5rp0l0HwUbzCxrt9vq8g8Evk)
 * [Portugal data](https://drive.google.com/open?id=1QnyjUUBT_P476dEl0WfQwVnW15Ie7ogty7DiOkMhHLo)
 <br><br>
+
+Austria
+* [Austria form GE](https://docs.google.com/forms/d/e/1FAIpQLSeUzUPg9KZAQbMRCYV4ZrOI2hJ3RJ0oqp73XIIBlZjC1shGSA/viewform)
+* [Austria data](https://drive.google.com/open?id=19gKSyKmT4yU7F32R3lBM6p0rmMJXusX_uMYDq1CMTIo)
+<br><br>
+
+Poland - _Simon with Delaney's friend_
+
 
 Egypt - _Tarek?_<br>
 Morocco - _Tarek?_<br>
