@@ -1,0 +1,30 @@
+A non-branded #findthemaps donation site map & list can be embedded easily on any webpage.
+
+**The embeddable page is here:**
+
+https://findthemasks.com/give.html
+
+**Example of usage:**
+
+https://ktla.com/news/local-news/how-to-donate-ppe-to-southern-california-hospitals/
+
+**Code sample:**
+
+`<iframe style="width: 100%; height: 800px; border: none;" src="https://findthemasks.com/give.html"></iframe>`
+
+There page has 3 core parts:
+1. Map of donation sites
+2. Filters
+3. List of donation sites
+
+Each of these can be independently turned on or off via `query-parameters`:
+
+`?hide-map={true/false}`
+
+`?hide-filters={true/false}`
+
+`?hide-list={true/false}` 
+
+To target only one specific state, include:
+
+`?state=ca` (for example)
