@@ -44,7 +44,6 @@ Portugal - _Claudia_<br>
 
 Egypt - _Tarek?_<br>
 Morocco - _Tarek?_<br>
-
 Poland - _Simon_<br>
 Russia, Ukraine  - _Elena?_<br><br>
 
