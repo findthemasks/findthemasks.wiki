@@ -48,11 +48,12 @@ Austria
 <br><br>
 
 Poland - _Simon with Delaney's friend_
-
+* [Poland form PL](https://drive.google.com/open?id=1hnfMBqCkdLhM8FSQIiP6AaSxT9vz4NM2d8RXwyrAVZk)
+* [Poland data](https://drive.google.com/open?id=10EsvvozwLTQpn0ejvPjZSWt9lve3fnMHBHltW-v_zkY)
+<br><br>
 
 Egypt - _Tarek?_<br>
 Morocco - _Tarek?_<br>
-Poland - _Simon_<br>
 Russia, Ukraine  - _Elena?_<br><br>
 
 Translation software : Smartling - _Nate with JC_<br>
