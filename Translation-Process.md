@@ -7,6 +7,7 @@
 
 ### Translator workflow
 1. If you would like to join as a translator please send your email address to someone in the #i18n slack channel and they can invite you to the Smartling translation platform. Once you've received the email, sign up and you will be redirected to the project's dashboard.
+1. This presentation will walk you through how to work within Smartling:  https://docs.google.com/presentation/u/1/d/1p2PjanY-wCEfwLgx9eF3ie1kzu5I8BNgst5_fvhjRZQ/edit?usp=sharing
 1. All new strings are automatically machine translated and published back to this repo. Translators can access strings in the "Published" state and can review and make changes there. As soon as they re-save the strings, Smartling will automatically open a new PR to this repo.
 
 ### Adding a new language
