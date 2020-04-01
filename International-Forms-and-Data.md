@@ -17,9 +17,9 @@ Switzerland
 * [Switzerland form IT](https://drive.google.com/open?id=1E_X9JJcMCJAg69imKsrTTItbnKPcALq3o8vV99st3hs)
 * [Switzerland data](https://drive.google.com/open?id=1mFbEzrWW8XLfrkAL0eCzGd1pCVNl6-QUxkoeubtdbPI) - doesn't include EN <br><br>
 
-UK
-* [UK form EN](https://drive.google.com/open?id=11u77lVmIAt-B0245uD09UXEFV7XNSJo4op_DhoS5kfY)
-* [UK data](https://drive.google.com/open?id=1qPUdGOEZl-c8sQ6Vlm7h48OZScBOVGjzz88AyGCQvEc)
+GB - United Kingdom
+* [GB form EN](https://drive.google.com/open?id=11u77lVmIAt-B0245uD09UXEFV7XNSJo4op_DhoS5kfY)
+* [GB data](https://drive.google.com/open?id=1qPUdGOEZl-c8sQ6Vlm7h48OZScBOVGjzz88AyGCQvEc)
 <br><br>
 
 Germany - _Eva with Elena_
