@@ -1,16 +1,16 @@
 
 
-Canada - _Linda_
+CA - Canada - _Linda_
 * [Canada form EN](https://drive.google.com/open?id=1MRI9FEZIlCXjpi-ULarMPNLARFAtHONOJcSWDyA3iak)
 * [Canada from FR](https://drive.google.com/open?id=1Epb0OeSgqvVRYj0gEgzuB9_ngUfpydt-URluxGHzvV8)
 * [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) - doesn't include the results of the FR form yet <br><br>
 
-France - _Jenny with Theo, Elena, Delaney, Delaney's friend_
+FR - France - _Jenny with Theo, Elena, Delaney, Delaney's friend_
 * [French form EN](https://drive.google.com/open?id=1nyejh2JL0YtOkMw87UtMDKXY8oVcJQnfEyusGjNVpmA)
 * [French form FR](https://drive.google.com/open?id=1WCevDFBh-p0cryRKpfCt716BrwIYhoTIq6CscnaQCCY)
 * [French data](https://docs.google.com/spreadsheets/d/1YGWlGPOfJFEsUP6VTFCVohlsHxKMYA5HppatbLwNBVk/edit?usp=sharing)<br><br>
 
-Switzerland
+CH - Switzerland
 * [Switzerland form EN](https://drive.google.com/open?id=1iIS_6kp2gOV7oBhVRVUXbGMNY1vbmPeCw8E3fq3eskQ)
 * [Switzerland form DE](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
 * [Switzerland form FR](https://drive.google.com/open?id=1lZ1zepAjRFu4GZyP9yW_Wfas3mUChcZc0Z8Y46eI3M8)
@@ -22,32 +22,32 @@ GB - United Kingdom
 * [GB data](https://drive.google.com/open?id=1qPUdGOEZl-c8sQ6Vlm7h48OZScBOVGjzz88AyGCQvEc)
 <br><br>
 
-Germany - _Eva with Elena_
+DE - Germany - _Eva with Elena_
 * [Germany form DE ](https://docs.google.com/forms/d/16YAclvnp5C5dUx64UClIkgjvpANSqubcl3gkhdRQ1A0/edit)
 * [Germany data](https://drive.google.com/open?id=1qiR4JRvPrbOwlPnEXCoUFWpfZtV9xadjBTCOhVy-dJM)
 <br><br>
 
-Spain - _Loubna with Delaney, Delaney's friend_
+ES - Spain - _Loubna with Delaney, Delaney's friend_
 * [Spain form ES](https://drive.google.com/open?id=1ctcw5qnVonr5MxSZ9VqHZnDADWRRsGQ1C0BxHm5UVfI)
 * [Spain data](https://drive.google.com/open?id=1S3FO5gmXUvQdsGXjC0hBSUxBJZoaUzy1ctylTjUGOlM)
 <br><br>
 
-Italy
+IT - Italy
 * [Italy form IT](https://drive.google.com/open?id=19HDfBSo4tOdV_gBWamCyR2MAogc5x24iG43WftiODGQ)
 * [Italy data](https://drive.google.com/open?id=1YHt6G1ghcXrRqXflevxHAwg2XOXmG2Cym6nSS5vXe7Q)
 <br><br>
 
-Portugal - _Claudia_<br>
+PT - Portugal - _Claudia_<br>
 * [Portugal form PT](https://drive.google.com/open?id=1IAKdAdJVhkOuMBFWpoa5rp0l0HwUbzCxrt9vq8g8Evk)
 * [Portugal data](https://drive.google.com/open?id=1QnyjUUBT_P476dEl0WfQwVnW15Ie7ogty7DiOkMhHLo)
 <br><br>
 
-Austria
+AT - Austria
 * [Austria form DE](https://docs.google.com/forms/d/e/1FAIpQLSeUzUPg9KZAQbMRCYV4ZrOI2hJ3RJ0oqp73XIIBlZjC1shGSA/viewform)
 * [Austria data](https://drive.google.com/open?id=19gKSyKmT4yU7F32R3lBM6p0rmMJXusX_uMYDq1CMTIo)
 <br><br>
 
-Poland - _Simon with Delaney's friend_
+PL - Poland - _Simon with Delaney's friend_
 * [Poland form PL](https://drive.google.com/open?id=1hnfMBqCkdLhM8FSQIiP6AaSxT9vz4NM2d8RXwyrAVZk)
 * [Poland data](https://drive.google.com/open?id=10EsvvozwLTQpn0ejvPjZSWt9lve3fnMHBHltW-v_zkY)
 <br><br>
