@@ -23,7 +23,7 @@ GB - United Kingdom
 <br><br>
 
 Germany - _Eva with Elena_
-* [Germany form DE ](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
+* [Germany form DE ](https://docs.google.com/forms/d/16YAclvnp5C5dUx64UClIkgjvpANSqubcl3gkhdRQ1A0/edit)
 * [Germany data](https://drive.google.com/open?id=1qiR4JRvPrbOwlPnEXCoUFWpfZtV9xadjBTCOhVy-dJM)
 <br><br>
 
@@ -62,5 +62,5 @@ Data - _Catherine & Charlie with Rehan_<br>
 CTO - _Graeme_ <br>
 Mastermind - _Rachel_
 
-[Smartline introduction for translators](https://docs.google.com/presentation/d/1p2PjanY-wCEfwLgx9eF3ie1kzu5I8BNgst5_fvhjRZQ/edit?usp=sharing)
+[Smartling introduction for translators](https://docs.google.com/presentation/d/1p2PjanY-wCEfwLgx9eF3ie1kzu5I8BNgst5_fvhjRZQ/edit?usp=sharing)
 
