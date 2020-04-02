@@ -15,7 +15,7 @@ CH - Switzerland
 * [Switzerland form DE](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
 * [Switzerland form FR](https://drive.google.com/open?id=1lZ1zepAjRFu4GZyP9yW_Wfas3mUChcZc0Z8Y46eI3M8)
 * [Switzerland form IT](https://drive.google.com/open?id=1E_X9JJcMCJAg69imKsrTTItbnKPcALq3o8vV99st3hs)
-* [Switzerland data](https://drive.google.com/open?id=1mFbEzrWW8XLfrkAL0eCzGd1pCVNl6-QUxkoeubtdbPI) - doesn't include EN <br><br>
+* [Switzerland data](https://drive.google.com/open?id=1mFbEzrWW8XLfrkAL0eCzGd1pCVNl6-QUxkoeubtdbPI)<br><br>
 
 GB - United Kingdom
 * [GB form EN](https://drive.google.com/open?id=11u77lVmIAt-B0245uD09UXEFV7XNSJo4op_DhoS5kfY)
