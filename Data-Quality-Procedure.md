@@ -217,7 +217,7 @@ Answer: Leave it empty.
 
 <br>
 
-#### What entities qualify as recipients?
+## What entities qualify as recipients?
 
 Moderators will encounter entries where it is unclear whether or not a recipient needs PPE more than an emergency room or ICU. At present, our guidelines are very permissive. They may change as we get guidance from medical professionals. 
 
@@ -229,6 +229,8 @@ If you're vexed, please ask the on the #data Slack channel for extra opinions.  
 
 * **Dentists:** If the clinic is continuing emergency procedures, then approve. Check their website for info, or call the clinic to verify. 
 * **Pharmacies:** We have been converging on 'no' for this.
+
+* **International:** We list entities in any United States state or territory (multiple entries in the Mariana Islands!). We can direct Canadian and European entities to our sister findthemasks sites.
 
 <br>
 
