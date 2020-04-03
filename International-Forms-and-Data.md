@@ -55,6 +55,7 @@ PL - Poland - _Simon with Delaney's friend_
 Egypt - _Tarek?_<br>
 Morocco - _Tarek?_<br>
 Russia, Ukraine  - _Elena?_<br><br>
+Chinese Mandarin - _Emily and Linda_
 
 Translation software : Smartling - _Nate with JC_<br>
 Compiling data forms - _Susan_<br>
