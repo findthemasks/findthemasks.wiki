@@ -5,7 +5,7 @@ CA - Canada - _Linda_
 * [Canada from FR](https://drive.google.com/open?id=1Epb0OeSgqvVRYj0gEgzuB9_ngUfpydt-URluxGHzvV8)
 * [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) - doesn't include the results of the FR form yet <br><br>
 
-FR - France - _Jenny with Theo, Elena, Delaney, Delaney's friend_
+FR - France - _Jenny with Theo, Elena, Delaney, Emily, AND Pierre-Xavier, Ethan & team_
 * [French form EN](https://drive.google.com/open?id=1nyejh2JL0YtOkMw87UtMDKXY8oVcJQnfEyusGjNVpmA)
 * [French form FR](https://drive.google.com/open?id=1WCevDFBh-p0cryRKpfCt716BrwIYhoTIq6CscnaQCCY)
 * [French data](https://docs.google.com/spreadsheets/d/1YGWlGPOfJFEsUP6VTFCVohlsHxKMYA5HppatbLwNBVk/edit?usp=sharing)<br><br>
@@ -27,7 +27,7 @@ DE - Germany - _Eva with Elena_
 * [Germany data](https://drive.google.com/open?id=1qiR4JRvPrbOwlPnEXCoUFWpfZtV9xadjBTCOhVy-dJM)
 <br><br>
 
-ES - Spain - _Loubna with Delaney, Delaney's friend_
+ES - Spain - _Loubna with Delaney, Emily_
 * [Spain form ES](https://drive.google.com/open?id=1ctcw5qnVonr5MxSZ9VqHZnDADWRRsGQ1C0BxHm5UVfI)
 * [Spain data](https://drive.google.com/open?id=1S3FO5gmXUvQdsGXjC0hBSUxBJZoaUzy1ctylTjUGOlM)
 <br><br>
@@ -54,8 +54,10 @@ PL - Poland - _Simon with Delaney's friend_
 
 Egypt - _Tarek?_<br>
 Morocco - _Tarek?_<br>
-Russia, Ukraine  - _Elena?_<br><br>
-Chinese Mandarin - _Emily and Linda_
+Russia - _Erik with Elena?_<br>
+Ukraine - _Elena?_<br>
+Chinese Mandarin - _Emily and Linda_<br>
+India - _Gaurav_<br><br>
 
 Translation software : Smartling - _Nate with JC_<br>
 Compiling data forms - _Susan_<br>
