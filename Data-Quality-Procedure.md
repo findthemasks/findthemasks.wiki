@@ -228,6 +228,11 @@ Until we develop more-nuanced guidelines, we must rely on moderators' judgement.
 If you're vexed, please ask the on the #data Slack channel for extra opinions.  If everyone is vexed, then the answer is "yes" -- the entry should be included.
 
 * **Dentists:** If the clinic is continuing emergency procedures, then approve. Check their website for info, or call the clinic to verify. 
+
+* **Individual home-health providers** If they appear to be operating professionally, they are approved.
+
+* **Eye Doctors** At this time, they are approved. Mark FMZ any that you're uncertain about.
+
 * **Pharmacies:** We have been converging on 'no' for this.
 
 * **International:** We list entities in any United States state or territory (multiple entries in the Mariana Islands!). We can direct Canadian and European entities to our sister findthemasks sites.
