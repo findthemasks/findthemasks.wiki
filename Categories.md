@@ -53,3 +53,6 @@ Including ambulance services or paramedic services, are emergency services which
 
 ### Law Enforcement
 
+### Fire Department
+
+### Jail 
