@@ -39,6 +39,8 @@ Medical workers who must visit the homes of their patients.
 
 Facilities devoted to the rehabilitation of patients with various neurological, musculo-skeletal, orthopedic and other medical conditions following stabilization of their acute medical issues. Includes physical/occuptational therapy and transfer services.
 
+### Travel Nurse
+
 ### Dentist - Emergency Practice
 
 ### Eye Doctor (Opthamology)
@@ -71,22 +73,20 @@ Facilities specializing in mental and behavioral health including inpatient care
 
 ### Medical Transportation
 
+### Jail 
+
+### Blood Bank
+
 ### Addiction Facility
 
 Drug or alcohol rehabilitation and addiction treatment including inpatient rehab or outpatient treatment.
 
 
-## Internal Categories
-
-### Jail 
-
-### Blood Bank
-
 ### Law Enforcement
 
 ### Fire Department
 
-### Travel Nurse
+
 
 ### Homeless Shelter
 
