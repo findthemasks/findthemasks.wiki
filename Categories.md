@@ -61,6 +61,8 @@ Including ambulance services or paramedic services, are emergency services which
 
 ### Drive-in Testing Location
 
+### Medical Transportation
+
 ## Internal Categories
 
 ### Hospice
@@ -78,3 +80,7 @@ Including ambulance services or paramedic services, are emergency services which
 ### Blood Bank
 
 ### Food Bank
+
+### Transportation 
+
+They move stuff, or people, but those things are not patients.
