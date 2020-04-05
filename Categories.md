@@ -1,4 +1,5 @@
-We propose two classes of categories. External Categories are presented on the intake form, and are the kinds of institutions/groups from which we're really seeking input. Internal Categories are set by moderators only, and help us to differentiate within "other" and between entities that aren't great fits for the external categories.
+Proposed categories, with ordering.
+
 
 ## External Categories
 
@@ -25,7 +26,7 @@ Medical facilities that specialize in elective same-day or outpatient surgical p
 
 Individual practice, or small clinical practice. 
 
-### COVID-19 Testing Location
+### COVID-19 Testing Location (option added April 5)
 
 ### Emergency Medical Services
 
@@ -39,15 +40,15 @@ Medical workers who must visit the homes of their patients.
 
 Facilities devoted to the rehabilitation of patients with various neurological, musculo-skeletal, orthopedic and other medical conditions following stabilization of their acute medical issues. Includes physical/occuptational therapy and transfer services.
 
-### Travel Nurse
+### Travel Nurse (Option added April 5)
 
-### Dentist - Emergency Practice
+### Dentist - Emergency Practice (Option added April 5)
 
-### Eye Doctor (Opthamology)
+### Eye Doctor (Opthamology) (Option added April 5)
 
-### Hospice
+### Hospice (Option added April 5)
 
-### Assisted Living 
+### Assisted Living  (Option added April 5)
 
 ### Pharmacy 
 
@@ -69,33 +70,31 @@ In many cases, dialysis treatments cannot be interrupted.
 
 Facilities specializing in mental and behavioral health including inpatient care or outpatient treatment
 
-### Testing/Diagnostic Laboratory
+### Testing/Diagnostic Laboratory (Option added April 5)
 
-### Medical Transportation
+### Medical Transportation (Option added April 5)
 
-### Jail 
+### Jail (Option added April 5)
 
-### Blood Bank
+### Blood Bank (Option added April 5)
 
-### Addiction Facility
+### Addiction Facility 
 
 Drug or alcohol rehabilitation and addiction treatment including inpatient rehab or outpatient treatment.
 
 
-### Law Enforcement
+### Law Enforcement (Option added April 5)
 
-### Fire Department
+### Fire Department (Option added April 5)
 
-
-
-### Homeless Shelter
+### Homeless Shelter (Option added April 5)
 
 Homeless Shelter that does not offer medical services
 
-### Food Bank
+### Food Bank (Option added April 5)
 
 Distributes food to the needy, but does not offer any medical services
 
-### Transportation 
+### Transportation (Option added April 5)
 
 Move people or things, but those people/things are not medical patients.
