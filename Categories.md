@@ -1,4 +1,4 @@
-We are proposing to have two classes of categories. External Categories are presented on the intake form, and are the kinds of institutions/groups from which we're really seeking input. Internal Categories are set by moderators only, and help us to differentiate within "other" and between entities that aren't great fits for the external categories.
+We propose two classes of categories. External Categories are presented on the intake form, and are the kinds of institutions/groups from which we're really seeking input. Internal Categories are set by moderators only, and help us to differentiate within "other" and between entities that aren't great fits for the external categories.
 
 ## External Categories
 
