@@ -25,7 +25,7 @@ Medical facilities that specialize in elective same-day or outpatient surgical p
 
 Individual practice, or small clinical practice. 
 
-### Drive-in COVID-19 Testing Location
+### COVID-19 Testing Location
 
 ### Emergency Medical Services
 
@@ -55,7 +55,6 @@ A facility for preparing, compounding, and dispensing medicinal drugs.
 
 Facility for the practice of dentistry, orthodontics, and other oral health.
 
-
 ### Public Health Facility
 
 ### Dialysis Center
@@ -67,7 +66,6 @@ In many cases, dialysis treatments cannot be interrupted.
 ### Mental Health 
 
 Facilities specializing in mental and behavioral health including inpatient care or outpatient treatment
-
 
 ### Testing/Diagnostic Laboratory
 
@@ -92,10 +90,12 @@ Drug or alcohol rehabilitation and addiction treatment including inpatient rehab
 
 ### Homeless Shelter
 
+Homeless Shelter that does not offer medical services
+
 ### Food Bank
 
 Distributes food to the needy, but does not offer any medical services
 
 ### Transportation 
 
-They move stuff, or people, but those things are not patients.
+Move people or things, but those people/things are not medical patients.
