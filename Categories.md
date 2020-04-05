@@ -2,6 +2,10 @@
 
 A general or specialized institution providing medical or surgical treatment typically including inpatient facilities.
 
+### Urgent Care
+
+An institution providing primary care on an as-needed basis with short wait-times.
+
 ### Outpatient clinic 
 
 Part of a hospital or independent clinic for the diagnosis or treatment of patients who do not require a bed. Including urgent care, pediatric, orthopedic, and diagnostic facilities.
@@ -9,19 +13,13 @@ Part of a hospital or independent clinic for the diagnosis or treatment of patie
 ### Skilled Nursing Facility 
 a healthcare institution that has at least one full-time registered nurse (many facilities have much more than this on staff at any given time) as well as a doctor, provides nursing care 24 hours a day, and has a place to store and dispense medication. The staff at skilled nursing facilities also help with meals and personal hygiene.
 
-### Hospice
+### Ambulatory Surgical Center
 
-### Assisted Living 
-
-### Home Care
+Medical facilities that specialize in elective same-day or outpatient surgical procedures
 
 ### Doctor's Office
 
 Individual practice, should maybe just be switched to outpatient as well
-
-### Ambulatory Surgical Center
-
-Medical facilities that specialize in elective same-day or outpatient surgical procedures
 
 ### Rehab Facility
 
@@ -49,14 +47,20 @@ Including ambulance services or paramedic services, are emergency services which
 
 ### Public Health Facility
 
-### Urgent Care
+### Dialysis Center
+
+### Community Health Organization
+
+### Home Care
+
+### Testing/Diagnostic Laboratory
+
+### Hospice
+
+### Assisted Living 
 
 ### Law Enforcement
 
 ### Fire Department
 
 ### Jail 
-
-### Testing/Diagnostic Laboratory
-
-### Dialysis Center
