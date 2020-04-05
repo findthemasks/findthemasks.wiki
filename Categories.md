@@ -11,9 +11,9 @@ a healthcare institution that has at least one full-time registered nurse (many 
 
 ###Hospice
 
-###Assisted Living 
+### Assisted Living 
 
-###Home Care
+### Home Care
 
 ### Doctor's Office
 
