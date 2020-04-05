@@ -6,10 +6,10 @@ A general or specialized institution providing medical or surgical treatment typ
 
 Part of a hospital or independent clinic for the diagnosis or treatment of patients who do not require a bed. Including urgent care, pediatric, orthopedic, and diagnostic facilities.
 
-###Skilled Nursing Facility 
+### Skilled Nursing Facility 
 a healthcare institution that has at least one full-time registered nurse (many facilities have much more than this on staff at any given time) as well as a doctor, provides nursing care 24 hours a day, and has a place to store and dispense medication. The staff at skilled nursing facilities also help with meals and personal hygiene.
 
-###Hospice
+### Hospice
 
 ### Assisted Living 
 
