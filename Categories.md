@@ -72,3 +72,9 @@ Including ambulance services or paramedic services, are emergency services which
 ### Fire Department
 
 ### Jail 
+
+### Homeless Shelter
+
+### Blood Bank
+
+### Food Bank
