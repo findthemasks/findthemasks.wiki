@@ -57,6 +57,6 @@ Including ambulance services or paramedic services, are emergency services which
 
 ### Jail 
 
-### Testing Facility
+### Testing/Diagnostic Laboratory
 
 ### Dialysis Center
