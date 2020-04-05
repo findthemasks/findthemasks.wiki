@@ -23,19 +23,29 @@ Medical facilities that specialize in elective same-day or outpatient surgical p
 
 ### Doctor's Office
 
-Individual practice, should maybe just be switched to outpatient as well
+Individual practice, or small clinical practice. 
+
+### Drive-in COVID-19 Testing Location
+
+### Emergency Medical Services
+
+Including ambulance services or paramedic services, are emergency services which treat illnesses and injuries that require an urgent medical response, providing out-of-hospital treatment and transport to definitive care
+
+### Home Care
+
+Medical workers who must visit the homes of their patients.
 
 ### Rehab Facility
 
-Facilities devoted to the rehabilitation of patients with various neurological, musculo-skeletal, orthopedic and other medical conditions following stabilisation of their acute medical issues. Includes physical/occuptational therapy and transfer services.
+Facilities devoted to the rehabilitation of patients with various neurological, musculo-skeletal, orthopedic and other medical conditions following stabilization of their acute medical issues. Includes physical/occuptational therapy and transfer services.
 
-### Mental Health 
+### Dentist - Emergency Practice
 
-Facilities specializing in mental and behavioral health including inpatient care or outpatient treatment
+### Eye Doctor (Opthamology)
 
-### Addiction Facility
+### Hospice
 
-Drug or alcohol rehabilitation and addiction treatment including inpatient rehab or outpatient treatment.
+### Assisted Living 
 
 ### Pharmacy 
 
@@ -45,41 +55,46 @@ A facility for preparing, compounding, and dispensing medicinal drugs.
 
 Facility for the practice of dentistry, orthodontics, and other oral health.
 
-### Emergency Medical Services
-
-Including ambulance services or paramedic services, are emergency services which treat illnesses and injuries that require an urgent medical response, providing out-of-hospital treatment and transport to definitive care
 
 ### Public Health Facility
 
 ### Dialysis Center
 
+In many cases, dialysis treatments cannot be interrupted.
+
 ### Community Health Organization
 
-### Home Care
+### Mental Health 
+
+Facilities specializing in mental and behavioral health including inpatient care or outpatient treatment
+
 
 ### Testing/Diagnostic Laboratory
 
-### Drive-in Testing Location
-
 ### Medical Transportation
+
+### Addiction Facility
+
+Drug or alcohol rehabilitation and addiction treatment including inpatient rehab or outpatient treatment.
+
 
 ## Internal Categories
 
-### Hospice
+### Jail 
 
-### Assisted Living 
+### Blood Bank
 
 ### Law Enforcement
 
 ### Fire Department
 
-### Jail 
+### Travel Nurse
 
 ### Homeless Shelter
 
-### Blood Bank
-
 ### Food Bank
+
+Distributes food to the needy, but does not offer any medical services
 
 ### Transportation 
 
