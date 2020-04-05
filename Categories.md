@@ -1,3 +1,7 @@
+We are proposing to have two classes of categories. External Categories are presented on the intake form, and are the kinds of institutions/groups from which we're really seeking input. Internal Categories are set by moderators only, and help us to differentiate within "other" and between entities that aren't great fits for the external categories.
+
+## External Categories
+
 ### Hospital
 
 A general or specialized institution providing medical or surgical treatment typically including inpatient facilities.
@@ -54,6 +58,10 @@ Including ambulance services or paramedic services, are emergency services which
 ### Home Care
 
 ### Testing/Diagnostic Laboratory
+
+### Drive-in Testing Location
+
+## Internal Categories
 
 ### Hospice
 
