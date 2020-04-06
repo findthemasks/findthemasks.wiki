@@ -69,6 +69,10 @@ A facility for preparing, compounding, and dispensing medicinal drugs.
 
 ### Public Health Facility
 
+### Hospital Foundation (Option added April 5)
+
+Hospital foundations have begun to do PPE outreach/collection in support of hospital workers.
+
 ### Dialysis Center
 
 In many cases, dialysis treatments cannot be interrupted.
