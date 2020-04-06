@@ -35,7 +35,7 @@ Including ambulance services or paramedic services, are emergency services which
 
 Medical workers who must visit the homes of their patients.
 
-### Jail (with medical clinic) (Option added April 5)
+### Jail/Detention Facility (with medical clinic) (Option added April 5)
 
 Jails or detention facilities that focus on the incarcerated with medical conditions.
 
@@ -89,7 +89,7 @@ Laboratories that perform medical testing, especially for COVID-19.
 
 Transport patients with medical needs.
 
-### Jail (Option added April 5)
+### Jail/detention facility (Option added April 5)
 
 Jails/detention facilities in general, without integrated medical facilities (see medical jail option above)
 
