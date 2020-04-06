@@ -1,4 +1,4 @@
-Proposed categories, with ordering.
+Revisions to categories are documented both here and in the CategoryList tab of the main Sheet.
 
 ### Hospital
 
