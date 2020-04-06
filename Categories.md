@@ -1,8 +1,5 @@
 Proposed categories, with ordering.
 
-
-## External Categories
-
 ### Hospital
 
 A general or specialized institution providing medical or surgical treatment typically including inpatient facilities.
