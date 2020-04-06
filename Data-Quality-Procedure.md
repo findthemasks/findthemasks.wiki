@@ -142,6 +142,8 @@ Answer: Combine the information and surface both instructions in the entry that'
 
 * The data mod slack: https://join.slack.com/t/findthemasks/shared_invite/zt-czdjjznp-p8~9oKuXtV_gn7wEBZGGoA
 
+* Dedupe mod training presentation: https://docs.google.com/presentation/d/1fSueVCk_ZgfCd2anqPv1_gVZ96hheTrThB2F61p7svI/edit?usp=sharing
+
 <br>
 
 ## Coordinating between moderators
