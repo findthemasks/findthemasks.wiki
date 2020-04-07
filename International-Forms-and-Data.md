@@ -60,6 +60,7 @@ Morocco - _Tarek?_<br>
 Russia - _Erik with Elena?_<br>
 Ukraine - _Elena?_<br>
 Chinese Mandarin - _Emily and Linda_<br>
+Korean - _Emily and Sora_<br>
 India - _Gaurav_<br><br>
 
 Translation software : Smartling - _Nate with JC_<br>
