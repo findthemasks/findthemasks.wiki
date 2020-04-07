@@ -3,7 +3,7 @@ AT - Austria
 * [Austria data](https://drive.google.com/open?id=19gKSyKmT4yU7F32R3lBM6p0rmMJXusX_uMYDq1CMTIo)
 <br><br>
 
-CA - Canada - _Linda_
+CA - Canada - _Linda with Jane C, Nick Gottlieb, Amy Wang_
 * [Canada form EN](https://drive.google.com/open?id=1MRI9FEZIlCXjpi-ULarMPNLARFAtHONOJcSWDyA3iak)
 * [Canada from FR](https://drive.google.com/open?id=1Epb0OeSgqvVRYj0gEgzuB9_ngUfpydt-URluxGHzvV8)
 * [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) <br><br>
