@@ -8,7 +8,7 @@ CA - Canada - _Linda_
 * [Canada from FR](https://drive.google.com/open?id=1Epb0OeSgqvVRYj0gEgzuB9_ngUfpydt-URluxGHzvV8)
 * [Canada data](https://docs.google.com/spreadsheets/d/1STjEiAZVZncXMCUBkfLumRNk1PySLSmkvZuPqflQ1Yk/edit?usp=sharing) - doesn't include the results of the FR form yet <br><br>
 
-FR - France - _Jenny with Theo, Elena, Delaney, Emily, JC AND Pierre-Xavier, Andy & team_
+FR - France - _Jenny with Theo, Elena, Delaney, Emily, JC AND Pierre-Xavier, Andy & team_<br>
 Last proof-read 06.04.20 Pierre
 * [French form EN](https://drive.google.com/open?id=1nyejh2JL0YtOkMw87UtMDKXY8oVcJQnfEyusGjNVpmA)
 * [French form FR](https://drive.google.com/open?id=1WCevDFBh-p0cryRKpfCt716BrwIYhoTIq6CscnaQCCY)
@@ -31,17 +31,17 @@ DE - Germany - _Eva with Elena_
 * [Germany data](https://drive.google.com/open?id=1qiR4JRvPrbOwlPnEXCoUFWpfZtV9xadjBTCOhVy-dJM)
 <br><br>
 
-ES - Spain - _Loubna with Delaney, Emily_
+ES - Spain - _Loubna with Dominik, Damia, Delaney, Emily_
 * [Spain form ES](https://drive.google.com/open?id=1ctcw5qnVonr5MxSZ9VqHZnDADWRRsGQ1C0BxHm5UVfI)
 * [Spain data](https://drive.google.com/open?id=1S3FO5gmXUvQdsGXjC0hBSUxBJZoaUzy1ctylTjUGOlM)
 <br><br>
 
-IT - Italy
+IT - Italy - _Davide_
 * [Italy form IT](https://drive.google.com/open?id=19HDfBSo4tOdV_gBWamCyR2MAogc5x24iG43WftiODGQ)
 * [Italy data](https://drive.google.com/open?id=1YHt6G1ghcXrRqXflevxHAwg2XOXmG2Cym6nSS5vXe7Q)
 <br><br>
 
-PT - Portugal - _Claudia_<br>
+PT - Portugal - _Claudia with Patricia_<br>
 * [Portugal form PT](https://drive.google.com/open?id=1IAKdAdJVhkOuMBFWpoa5rp0l0HwUbzCxrt9vq8g8Evk)
 * [Portugal data](https://drive.google.com/open?id=1QnyjUUBT_P476dEl0WfQwVnW15Ie7ogty7DiOkMhHLo)
 <br><br>
