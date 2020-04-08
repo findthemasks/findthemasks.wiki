@@ -14,7 +14,7 @@ Last proof-read 06.04.20 Pierre
 * [French form FR](https://drive.google.com/open?id=1WCevDFBh-p0cryRKpfCt716BrwIYhoTIq6CscnaQCCY)
 * [French data](https://docs.google.com/spreadsheets/d/1YGWlGPOfJFEsUP6VTFCVohlsHxKMYA5HppatbLwNBVk/edit?usp=sharing)<br><br>
 
-CH - Switzerland
+CH - Switzerland - _Matthieu_
 * [Switzerland form EN](https://drive.google.com/open?id=1iIS_6kp2gOV7oBhVRVUXbGMNY1vbmPeCw8E3fq3eskQ)
 * [Switzerland form DE](https://drive.google.com/open?id=1adXa1aB0-W0sFCS3m246QdAuoseisTB7zYUrHU3MljQ)
 * [Switzerland form FR](https://drive.google.com/open?id=1lZ1zepAjRFu4GZyP9yW_Wfas3mUChcZc0Z8Y46eI3M8)
@@ -57,7 +57,7 @@ PL - Poland - _Simon with Delaney's friend_
 * [Poland data](https://drive.google.com/open?id=10EsvvozwLTQpn0ejvPjZSWt9lve3fnMHBHltW-v_zkY)
 <br><br>
 
-India - _Gaurav with Nischith, Sanjog_<br>
+IN - India - _Gaurav with Nischith, Sanjog_<br>
 * [India form](https://docs.google.com/forms/d/1ctE1739x2S3STlL-1eNpnhlBWzLvgDNXrdeutzYCKvo/edit)
 * [India data](https://docs.google.com/spreadsheets/d/1w6tm1IvVeR3g_4SvXQRlFHAtudgHvldUFEJlj1p4WDk/edit#gid=538781664)
 <br><br>
