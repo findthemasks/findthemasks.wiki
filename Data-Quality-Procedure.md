@@ -116,19 +116,30 @@ If 2+ entries have an exact-location match AND they are approved, then they will
 6.  Put checks next to the addresses that are similar (you may see 'Avenue' and 'Ave').
 
 7. Compare the data for the duplicate entries to determine if you need to augment or update which entry is live.
+
+* Check to see if ‘Type of request’ is marked as ‘Edit an existing entry.’ Take that into consideration when you decide how to combine information. Sometimes it’s selected by mistake but other times the person filling out the form really is trying to update instructions. 
+
 * If the new entry's information is better than the previous entry, then 
    * add an "x" to the "Approved" column for the new entry
    * remove the "x" from the previous entry
-   * add a 'D' in the 'Why not published' column.
+   * add a 'D' in the 'Why not published' column. if it is a complete duplicate.
+   * add a ‘DU’ in the 'Why not published' column if you are updating the new entry with some of the information from this entry.
+   * make sure that any additional supplies in the ‘What do you need’ column of the previous entry are included in the new entry
+
    * leave the following comment on the previous entry's approved cell: "Superseded by [ROW #]"
+   * make sure all the entries you’ve reconciled are marked ‘FM’ (for full moderation’ in the Mod Status column. Only the one that is staying approved needs to be formatted properly. See instructions for Data-moderator.
 
 * If the previous entry's information is better than the new entry, then
    * leave the "Approved" column for the new entry blank
-   * add a 'D' in the 'Why not published' column.  
+   * add a 'D' in the 'Why not published' column if it is a complete duplicate
+   * add a ‘DU’ in the 'Why not published' column if you are updating the previous entry with some of the information from the new entry
+   * make sure that any additional supplies in the ‘What do you need’ column of the new entry are included in the previous entry
    * leave the following comment on the previous entry's approved cell: "Duplicate of [ROW #]"
+   * make sure all the entries you’ve reconciled are marked ‘FM’ (for full moderation’ in the Mod Status column. Only the one that is staying approved needs to be formatted properly. See instructions for Data-moderator.
+
 
 #### Q: What if the duplicate entries have different drop off instructions? (and neither record seems to have better info than the other)
-Answer: Combine the information and surface both instructions in the entry that's Approved. See Row 1155 for example. 
+Answer: Combine the information and surface both instructions in the entry that's Approved. See Row 1155 for example. Sometimes the information may be conflicting. Use your best judgment. Mark ‘FZ’ in column C (Mod Status) to indicate further discussion is required.
 
 <br>
 
