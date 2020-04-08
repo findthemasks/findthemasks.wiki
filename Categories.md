@@ -1,4 +1,4 @@
-Revisions to categories are documented both here and in the CategoryList tab of the main Sheet.
+Revisions to categories are documented both here and in the CategoryList tab of the main Sheet. If new organization types are added here (and to the form), they must be added to "formEnumLookups.js" as well.
 
 ### Hospital
 
