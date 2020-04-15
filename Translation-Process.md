@@ -15,7 +15,9 @@ For an example of this see [this PR](https://github.com/findthemasks/findthemask
 
 2. Smartling Import / Export
 
-As soon as you open the PR, Smartling will automatically import the strings, use Google Translate to machine translate them, and then push a new branch to this repo with new versions of all the target language files, e.g. `fr.json`, `de.json`, `it.json`
+As soon as you open the PR, Smartling will automatically import the strings, use Google Translate to machine translate them, and then push a new branch to this repo with new versions of all the target language files, e.g. `fr.json`, `de.json`, `it.json`.
+
+This should all happen within 5-10 minutes, be patient and wait for the translations to come back before merging.
 
 For an example of this see [this PR](https://github.com/findthemasks/findthemasks/pull/507)
 
