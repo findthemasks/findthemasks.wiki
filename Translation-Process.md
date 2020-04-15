@@ -1,9 +1,24 @@
 #findthemasks is using Smartling's translation platform and [Github Integration](https://help.smartling.com/hc/en-us/articles/360008152513-GitHub-Connector-Overview) to facilitate translations of `public/i18n/en.json`.
 
 ### Developer workflow
-1. As you make changes to strings while adding a feature or fixing a bug, update them in `public/i18n/en.json`, and then push a branch and open a PR to master. You can also add a description of the string in `public/i18n/qqq.json`.
-1. As soon as you open the PR, Smartling will automatically import the strings, machine translate them, and then push a new branch to this repo with new versions of all the target language files, e.g. `fr.json`, `de.json`, `it.json`
-1. You can merge the PR into your branch before merging to master.
+1. Changing strings
+
+As you make changes to strings while adding a feature or fixing a bug, update them in `public/i18n/en.json`, and then push a branch and open a PR to master. You can also add a description of the string in `public/i18n/qqq.json`.
+
+Any copy changes should only be made in the `public/i18n/en.json` file and no changes should be made directly to any other language JSON files.
+
+For an example of this see [this PR](https://github.com/findthemasks/findthemasks/pull/506)
+
+2. Smartling Import / Export
+
+As soon as you open the PR, Smartling will automatically import the strings, use Google Translate to machine translate them, and then push a new branch to this repo with new versions of all the target language files, e.g. `fr.json`, `de.json`, `it.json`
+
+For an example of this see [this PR](https://github.com/findthemasks/findthemasks/pull/507)
+
+If you do not have collaborator access, please ask for it. Smartling  will not import translations from PRs you submit from a fork.
+
+3. Adding the translations
+You can merge the PR that Smartling opens into your branch before merging to master. Make sure you review the PR, the translations that come back are from Google Translate so pay extra attention to make sure the translations won't break the layout (e.g. HTML tags are different). This should rarely happen but if it does don't merge it in and post a question in #i18n.
 
 ### Translator workflow
 1. If you would like to join as a translator please send your email address to someone in the #i18n slack channel and they can invite you to the Smartling translation platform. Once you've received the email, sign up and you will be redirected to the project's dashboard.
