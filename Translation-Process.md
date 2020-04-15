@@ -37,3 +37,7 @@ You can merge the PR that Smartling opens into your branch before merging to mas
 1. The account owner will then "Authorize" the strings and they will automatically be machine translated to start. A PR with the strings for the new language will be opened.
 1. Merge the PR with the updated JSON file for the new language into master.
 1. Create a new branch and update `public/i18n.js` with the locale code and path to the newly created JSON file.
+
+### Google Forms
+
+Google Forms are not translated using the Smartling platform. There is unfortunately some manual copy/pasting that is required to align the Google Form, the Merge Config, and any filters that might use them. For questions such as "accepted items", "open packages?", "org types", and "request type" make sure that these are aligned in all three areas. For all other questions you can change copy however you'd like without impacting translations or filters on findthemasks.com. If you have questions please ask in Slack.
