@@ -24,6 +24,7 @@ For an example of this see [this PR](https://github.com/findthemasks/findthemask
 If you do not have collaborator access, please ask for it. Smartling  will not import translations from PRs you submit from a fork.
 
 3. Adding the translations
+
 You can merge the PR that Smartling opens into your branch before merging to master. Make sure you review the PR, the translations that come back are from Google Translate so pay extra attention to make sure the translations won't break the layout (e.g. HTML tags are different). This should rarely happen but if it does don't merge it in and post a question in #i18n.
 
 ### Translator workflow
