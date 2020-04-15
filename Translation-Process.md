@@ -1,4 +1,4 @@
-#findthemasks is using Smartling's translation platform and [Github Integration](https://help.smartling.com/hc/en-us/articles/360008152513-GitHub-Connector-Overview) to facilitate translations of `public/i18n/en.json`.
+#findthemasks is using Smartling's translation platform and [Github Integration](https://help.smartling.com/hc/en-us/articles/360008152513-GitHub-Connector-Overview) to facilitate translations of `public/i18n/en.json`. The Smartling integration allows us to export English strings from the github repo and then receive them back translated.
 
 ### Developer workflow
 1. Changing strings
