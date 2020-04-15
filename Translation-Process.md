@@ -7,6 +7,10 @@ As you make changes to strings while adding a feature or fixing a bug, update th
 
 Any copy changes should only be made in the `public/i18n/en.json` file and no changes should be made directly to any other language JSON files.
 
+Any changes that are made will also be immediately visible to every country site that uses that string. Be very careful about adding a US-specific call to action in a section that is used in every country. For country-specific strings, use country-specific partials in handlebars (TODO: Docs on country-specific partials).
+
+Any changes directly in the HTML will likely not be reflected on the main website since any content within an HTML tag that has the `i18n` class and a `data-i18n` attribute with the string key will be replaced using JS on page load. The HTML only exists as fallback text in case the JS fails (e.g. user has JS disabled).
+
 For an example of this see [this PR](https://github.com/findthemasks/findthemasks/pull/506)
 
 2. Smartling Import / Export
