@@ -1,10 +1,10 @@
 #findthemasks is using Smartling's translation platform and [Github Integration](https://help.smartling.com/hc/en-us/articles/360008152513-GitHub-Connector-Overview) to facilitate translations of `public/i18n/en.json`. The Smartling integration allows us to export English strings from the GitHub repo and then receive them back translated.
 
 **Jump to:**
-[Developer Workflow](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#developer-workflow)
-[Translation Workflow](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#translator-workflow)
-[Adding a New Language](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#adding-a-new-language)
-[What about Google Forms?](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#google-forms)
+<br>[Developer Workflow](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#developer-workflow)
+<br>[Translation Workflow](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#translator-workflow)
+<br>[Adding a New Language](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#adding-a-new-language)
+<br>[What about Google Forms?](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#google-forms)
 
 ### Developer Workflow
 1. Changing strings
