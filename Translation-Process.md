@@ -47,10 +47,11 @@ You can merge the PR that Smartling opens into your branch before merging to mas
 ### Google Forms
 
 **Google Forms are not translated using the Smartling platform**. Essentially we must translate this ourselves. Please ask for help on #i18n and #languages. 
-The manual workflow is as follows:
-1. Manually copy/paste to align all versions of the Google Form
-2. Manually copy/paste values into the Merge Config, and any filters that might use them.
-3. For Form sections such as "accepted items", "open packages?", "org types", and "request type" make sure that these are aligned in all three areas as they will get translated for the data mods in Sheets.
+Unfortunately, the manual workflow is as follows:
+1. Make your edit/change in Form.
+2. Manually copy/paste translation (Google translate or your own skills) to align all versions of the Google Form
+3. Manually copy/paste values into the Merge Config, and any filters that might use them.
+4. For Form sections such as "accepted items", "open packages?", "org types", and "request type" make sure that these are aligned in all three areas as they will get translated for the data mods in Sheets.
 
 For all other sections you can change copy however you'd like without impacting translations or filters on findthemasks.com. If you have questions please ask in Slack.
 If you need help clarifying a medical term in on our supported languages, message #i18n and #language for help.
