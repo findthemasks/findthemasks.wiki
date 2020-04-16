@@ -1,6 +1,12 @@
-#findthemasks is using Smartling's translation platform and [Github Integration](https://help.smartling.com/hc/en-us/articles/360008152513-GitHub-Connector-Overview) to facilitate translations of `public/i18n/en.json`. The Smartling integration allows us to export English strings from the GitHub repo and then receive them back translated.
+**#findthemasks is using Smartling's translation platform and [Github Integration]**(https://help.smartling.com/hc/en-us/articles/360008152513-GitHub-Connector-Overview) to facilitate translations of `public/i18n/en.json`. The Smartling integration allows us to export English strings from the GitHub repo and then receive them back translated.
 
-### Developer workflow
+**Jump to:**
+[Developer Workflow](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#developer-workflow)
+[Translation Workflow](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#translator-workflow)
+[Adding a New Language](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#adding-a-new-language)
+[What about Google Forms?](https://github.com/findthemasks/findthemasks/wiki/Translation-Process#google-forms)
+
+### Developer Workflow
 1. Changing strings
 
 As you make changes to strings while adding a feature or fixing a bug, update them in `public/i18n/en.json`, and then push a branch and open a PR to master. You can also add a description of the string in `public/i18n/qqq.json`.
@@ -40,4 +46,12 @@ You can merge the PR that Smartling opens into your branch before merging to mas
 
 ### Google Forms
 
-Google Forms are not translated using the Smartling platform. There is unfortunately some manual copy/pasting that is required to align the Google Form, the Merge Config, and any filters that might use them. For questions such as "accepted items", "open packages?", "org types", and "request type" make sure that these are aligned in all three areas. For all other questions you can change copy however you'd like without impacting translations or filters on findthemasks.com. If you have questions please ask in Slack.
+**Google Forms are not translated using the Smartling platform**. Essentially we must translate this ourselves. Please ask for help on #i18n and #languages. 
+The manual workflow is as follows:
+1. Manually copy/paste to align all versions of the Google Form
+2. Manually copy/paste values into the Merge Config, and any filters that might use them.
+3. For Form sections such as "accepted items", "open packages?", "org types", and "request type" make sure that these are aligned in all three areas as they will get translated for the data mods in Sheets.
+
+For all other sections you can change copy however you'd like without impacting translations or filters on findthemasks.com. If you have questions please ask in Slack.
+If you need help clarifying a medical term in on our supported languages, message #i18n and #language for help.
+_e.g.,_ we don't want "gowns" to become "dress" in another language :)
