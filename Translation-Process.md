@@ -54,5 +54,5 @@ Unfortunately, the manual workflow is as follows:
 4. For Form sections such as "accepted items", "open packages?", "org types", and "request type" make sure that these are aligned in all three areas as they will get translated for the data mods in Sheets.
 
 For all other sections you can change copy however you'd like without impacting translations or filters on findthemasks.com. If you have questions please ask in Slack.
-If you need help clarifying a medical term in on our supported languages, message #i18n and #language for help.
+**If you need help clarifying a medical term in on our supported languages, message #i18n and #language for help.**
 _e.g.,_ we don't want "gowns" to become "dress" in another language :)
