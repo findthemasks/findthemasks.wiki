@@ -21,7 +21,7 @@ This should all happen within 5-10 minutes, be patient and wait for the translat
 
 For an example of this see [this PR](https://github.com/findthemasks/findthemasks/pull/507)
 
-If you do not have collaborator access, please ask for it. Smartling  will not import translations from PRs you submit from a fork.
+**If you do not have collaborator access, please ask for it. Smartling  will not import translations from PRs you submit from a fork.**
 
 3. Adding the translations
 
