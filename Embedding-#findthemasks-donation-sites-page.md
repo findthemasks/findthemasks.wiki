@@ -28,3 +28,9 @@ Each of these can be independently turned on or off via `query-parameters`:
 To target only one specific state, include:
 
 `?state=ca` (for example)
+
+You can also initialize the map at a certain location using either:
+
+`?q={place or address like you would type into Google maps}`
+or
+`?coords={lat,lng}&zoom=12` (note, zoom is optional and will default to 11)
