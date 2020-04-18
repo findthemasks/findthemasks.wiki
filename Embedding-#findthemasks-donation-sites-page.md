@@ -36,3 +36,6 @@ You can also initialize the map at a certain location using either:
 or
 
 `?coords={lat,lng}&zoom=12` (note, zoom is optional and will default to 11)
+
+To translate the page into a supported language, include:
+`?locale=fr`
