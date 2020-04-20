@@ -1,4 +1,4 @@
-A non-branded #findthemaps donation site map & list can be embedded easily on any webpage.
+A non-branded #findthemasks donation site map & list can be embedded easily on any webpage.
 
 **The embeddable page is here:**
 
