@@ -33,6 +33,14 @@ For an example of this see [this PR](https://github.com/findthemasks/findthemask
 
 You can merge the PR that Smartling opens into your branch before merging to master. Make sure you review the PR, the translations that come back are from Google Translate so pay extra attention to make sure the translations won't break the layout (e.g. HTML tags are different). This should rarely happen but if it does don't merge it in and post a question in #i18n.
 
+### Inviting translators to Smartling
+1. Click on "Team" under The "Account Settings" dropdown. [Image](https://drive.google.com/open?id=1uFacgN39GSfvY-n1hWQhJTmmHv_3kaPR)
+1. Click on "Add User." (Image)[https://drive.google.com/open?id=13NZuOcOjivmH48iQXlOYh9fb1Ykfetnn]
+1. Select "Translation Resource" and fill out the translator's email. [Image](https://drive.google.com/open?id=1usCGaJP7N5wdZ-3oKw7HeJr8j5VpVLzh)
+1. Click on the card with the newly added translator. To ensure the invite is delivered click on "Resend invite" and resend it. We've sometimes noticed a bug with the email here. [Card](https://drive.google.com/open?id=1O9jtQlbWQjnrkig2vEk4FpcjMZU3-AkV) [Resend Invite](https://drive.google.com/open?id=15XXIgQdTT8Ocx_KIzy0rNHZSwvy2ryYg)
+1. Click on "Add Assignment." [Image](https://drive.google.com/open?id=1TPJXlvIAmZBCGToRe1hM2jlLj3ctwB3L)
+1. Select the translator's language pairs, the #findthemasks project default workflow, and all workflow steps. Then click "Add Assignment" and then "Save Changes." [Language Pairs](https://drive.google.com/open?id=1gUywqK2O18a-lYLSuTKGx20GAAmql_--) [Workflow Step](https://drive.google.com/open?id=182B7kPpXeueMnhHoWnyTV44ze1oB9yTq)[Workflow] (https://drive.google.com/open?id=160fUqDCh6ThWU6DIWX-8nzVFgFaZ5H_x)
+
 ### Translator workflow
 1. If you would like to join as a translator please send your email address to someone in the #i18n slack channel and they can invite you to the Smartling translation platform. Once you've received the email, sign up and you will be redirected to the project's dashboard.
 1. This presentation will walk you through how to work within Smartling:  https://docs.google.com/presentation/u/1/d/1p2PjanY-wCEfwLgx9eF3ie1kzu5I8BNgst5_fvhjRZQ/edit?usp=sharing
