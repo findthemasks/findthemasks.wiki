@@ -25,7 +25,7 @@ Each of these can be independently turned on or off via `query-parameters`:
 
 `?hide-list={true/false}` 
 
-There are several types of filters that you can apply to the list and map: **state**, **accepting**, and **org type**. All filter params should be URI encoded and you can use any filter you see in the dropdowns at [findthemasks.com](findthemasks.com).
+There are several types of filters that you can apply to the list and map: **state**, **accepting**, and **org type**. All filter params should be URI encoded and you can use any filter you see in the dropdowns at [https://findthemasks.com](https://findthemasks.com).
 
 To target only one specific state, accepted items, or org type include:
 
