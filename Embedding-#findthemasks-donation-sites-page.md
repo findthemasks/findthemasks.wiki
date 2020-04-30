@@ -25,19 +25,23 @@ Each of these can be independently turned on or off via `query-parameters`:
 
 `?hide-list={true/false}` 
 
-There are several types of filters that you can apply to the list and map: **state**, **accepting**, and **org type**. All filter params should be URI encoded
+There are several types of filters that you can apply to the list and map: **state**, **accepting**, and **org type**. All filter params should be URI encoded and you can use any filter you see in the dropdowns at findthemasks.com.
 
 To target only one specific state, accepted items, or org type include:
 
-`?state=ca` (for example)
-`?accepting=homemade masks` (for example)
-`?orgType=hospital` (for example)
+```
+?state=ca
+?accepting=homemade masks
+?orgType=hospital
+```
 
 To target multiple states, accepted items, or org type use comma separators:
 
-`?state=ca,ne,mi` (for example)
-`?accepting=homemade masks,gloves` (for example)
-`?orgType=hospital,public health facility` (for example)
+```
+?state=ca,ne,mi
+?accepting=homemade masks,gloves
+?orgType=hospital,public health facility
+```
 
 You can also initialize the map at a certain location using either:
 
