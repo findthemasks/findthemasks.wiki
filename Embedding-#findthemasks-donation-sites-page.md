@@ -25,9 +25,19 @@ Each of these can be independently turned on or off via `query-parameters`:
 
 `?hide-list={true/false}` 
 
-To target only one specific state, include:
+There are several types of filters that you can apply to the list and map: **state**, **accepting**, and **org type**. All filter params should be URI encoded
+
+To target only one specific state, accepted items, or org type include:
 
 `?state=ca` (for example)
+`?accepting=homemade masks` (for example)
+`?orgType=hospital` (for example)
+
+To target multiple states, accepted items, or org type use comma separators:
+
+`?state=ca,ne,mi` (for example)
+`?accepting=homemade masks,gloves` (for example)
+`?orgType=hospital,public health facility` (for example)
 
 You can also initialize the map at a certain location using either:
 
