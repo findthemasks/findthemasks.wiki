@@ -5,13 +5,14 @@ A #findthemasks donation site map & list can be embedded easily on any webpage.
 https://findthemasks.com/give.html
 
 ## Examples of our embedded map
-https://ktla.com/news/local-news/how-to-donate-ppe-to-southern-california-hospitals/
-https://theppedrive.com/ppe-drive-listing
-https://resource19.org/pages/search.html
-https://northernontarioppe.ca/pages/initiatives
 
-**Code sample:**
+* https://ktla.com/news/local-news/how-to-donate-ppe-to-southern-california-hospitals/
+* https://theppedrive.com/ppe-drive-listing
+* https://resource19.org/pages/search.html
+* https://northernontarioppe.ca/pages/initiatives
 
+## How to embed the map
+Add a `iframe` tag to your website:
 ```
 <iframe style="width: 100%; height: 800px; border: none;" src="https://findthemasks.com/give.html"></iframe>
 ```
@@ -22,14 +23,16 @@ The page has 3 core parts:
 3. List of donation sites
 
 Each of these can be independently turned on or off via `query-parameters`:
+* `?hide-map={true/false}`
+* `?hide-filters={true/false}`
+* `?hide-list={true/false}` 
 
-`?hide-map={true/false}`
+There are several types of filters that you can apply to the list and map: 
+* **state**
+* **accepting**
+* **org type**. 
 
-`?hide-filters={true/false}`
-
-`?hide-list={true/false}` 
-
-There are several types of filters that you can apply to the list and map: **state**, **accepting**, and **org type**. All filter params should be URI encoded and you can use any filter you see in the dropdowns at [https://findthemasks.com](https://findthemasks.com).
+All filter params should be URI encoded and you can use any filter you see in the dropdowns at [https://findthemasks.com](https://findthemasks.com).
 
 To target only one specific state, accepted items, or org type include:
 
