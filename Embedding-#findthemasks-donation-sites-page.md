@@ -56,3 +56,8 @@ or
 
 To translate the page into a supported language, include:
 `?locale=fr`
+
+You can combine each of these parameters using & like so:
+```
+https://findthemasks.com/give.html?hide-list=false&hide-map=false&state=ca&locale=fr&orgType=hospital
+```
