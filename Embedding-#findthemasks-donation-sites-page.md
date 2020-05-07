@@ -26,7 +26,7 @@ Each of these can be independently turned on or off via `query-parameters`:
 There are several types of filters that you can apply to the list and map: 
 * state
 * accepting
-* org type 
+* orgType 
 
 All filter params should be URI encoded and you can use any filter you see in the dropdowns at [https://findthemasks.com](https://findthemasks.com).
 
@@ -38,14 +38,15 @@ To target only one specific state, accepted items, or org type include:
 ?orgType=hospital
 ```
 
+### Filtering for multiple items
 To target multiple states, accepted items, or org type use comma separators:
-
 ```
 ?state=ca,ne,mi
 ?accepting=homemade masks,gloves
 ?orgType=hospital,public health facility
 ```
 
+### Setting the default map view
 You can also initialize the map at a certain location using either:
 
 `?q={place or address like you would type into Google maps}`
@@ -54,10 +55,12 @@ or
 
 `?coords={lat,lng}&zoom=12` (note, zoom is optional and will default to 11)
 
+### Translation
 To translate the page into a supported language, include:
 `?locale=fr`
 
-You can combine each of these parameters using & like so:
+### Combining parameters
+You can combine each parameter using `&` like so:
 ```
 https://findthemasks.com/give.html?hide-list=false&hide-map=false&state=ca&locale=fr&orgType=hospital
 ```
