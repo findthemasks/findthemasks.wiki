@@ -10,7 +10,9 @@ https://ktla.com/news/local-news/how-to-donate-ppe-to-southern-california-hospit
 
 **Code sample:**
 
-`<iframe style="width: 100%; height: 800px; border: none;" src="https://findthemasks.com/give.html"></iframe>`
+```
+<iframe style="width: 100%; height: 800px; border: none;" src="https://findthemasks.com/give.html"></iframe>
+```
 
 The page has 3 core parts:
 1. Map of donation sites
