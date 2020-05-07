@@ -1,6 +1,4 @@
-A #findthemasks donation site map & list can be embedded easily on any webpage.
-
-The embeddable page is here: https://findthemasks.com/give.html
+A #findthemasks donation site map & list can be embedded easily on any webpage. You can view this embed here: https://findthemasks.com/give.html
 
 ## Examples of our embedded map
 
