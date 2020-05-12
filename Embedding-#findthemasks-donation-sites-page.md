@@ -10,7 +10,7 @@ A #findthemasks donation site map & list can be embedded easily on any webpage. 
 ## How to embed the map
 Add a `iframe` tag to your website:
 ```
-<iframe style="width: 100%; height: 800px; border: none;" src="https://findthemasks.com/give.html"></iframe>
+<iframe style="width: 100%; height: 1000px; border: none;" src="https://findthemasks.com/give.html"></iframe>
 ```
 
 The page has 3 core parts:
