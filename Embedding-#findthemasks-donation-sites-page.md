@@ -4,7 +4,7 @@ A #findthemasks donation site map & list can be embedded easily on any webpage. 
 
 * https://ktla.com/news/local-news/how-to-donate-ppe-to-southern-california-hospitals/
 * https://theppedrive.com/ppe-drive-listing
-* https://resource19.org/pages/search.html
+* https://resource19.org/
 * https://northernontarioppe.ca/pages/initiatives
 
 ## How to embed the map
