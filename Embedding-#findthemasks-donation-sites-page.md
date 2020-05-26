@@ -18,8 +18,7 @@ The page has 3 core parts:
 2. Filters
 3. List of donation sites
 
-Each of these can be independently turned on or off via `query-parameters`:
-* `?hide-map={true/false}`
+Some of these can be independently turned on or off via `query-parameters`:
 * `?hide-filters={true/false}`
 * `?hide-list={true/false}` 
 
@@ -62,5 +61,5 @@ To translate the page into a supported language, include:
 ### Combining parameters
 You can combine each parameter using `&` like so:
 ```
-https://findthemasks.com/give.html?hide-list=false&hide-map=false&state=ca&locale=fr&orgType=hospital
+https://findthemasks.com/give.html?hide-list=false&state=ca&locale=fr&orgType=hospital
 ```
